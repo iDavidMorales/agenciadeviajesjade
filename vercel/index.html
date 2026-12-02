@@ -852,8 +852,12 @@
       return String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
     }
 
+    function removeMegaTravel(value) {
+      return String(value || '').replace(/\bmega\s*travel\b/gi, ' ').replace(/\s{2,}/g, ' ').replace(/\s+([,.;:!?])/g, '$1').trim();
+    }
+
     function applyCatalogFilters() {
-      const query = normalizeSearch(searchInput?.value || '');
+      const query = normalizeSearch(removeMegaTravel(searchInput?.value || ''));
       let visible = 0;
       cards.forEach((card) => {
         const filters = (card.dataset.filters || '').split(/\s+/);
@@ -893,24 +897,25 @@
         apiSearchGrid.classList.remove('active');
         apiSearchGrid.innerHTML = '';
         apiSearchStatus.classList.add('active');
-        apiSearchStatus.textContent = `Busqueda personalizada: sin resultados para "${query}".`;
+        apiSearchStatus.textContent = `No encontramos resultados para "${query}".`;
         return;
       }
       apiSearchGrid.innerHTML = items.map((item) => {
-        const title = item.name || 'Viaje Jade';
+        const title = removeMegaTravel(item.name) || 'Viaje Jade';
+        const description = removeMegaTravel(item.description || 'Resultado de búsqueda.');
         const detailRoute = buildDetailRoute(item);
         const quote = 'Hola Jade, quiero cotizar ' + title + (item.mt ? ' ID ' + item.mt : '');
         return `
           <article class="card travel-card api-card">
             <div class="cover">
               ${item.image ? `<img src="${escapeHtml(item.image)}" alt="${escapeHtml(title)}" loading="lazy">` : '<i class="fa-solid fa-earth-americas"></i>'}
-              ${item.mt ? `<span class="tag">ID ${escapeHtml(item.mt)}</span>` : '<span class="tag">MegaTravel</span>'}
+              ${item.mt ? `<span class="tag">ID ${escapeHtml(item.mt)}</span>` : '<span class="tag">Viaje</span>'}
             </div>
             <div class="card-body">
               <h3>${escapeHtml(title)}</h3>
-              <div class="route">${escapeHtml(item.description || 'Resultado personalizado de MegaTravel.')}</div>
+            <div class="route">${escapeHtml(description)}</div>
               <div class="meta">
-                <span class="pill"><i class="fa-solid fa-magnifying-glass"></i> Busqueda</span>
+                <span class="pill"><i class="fa-solid fa-magnifying-glass"></i> Coincidencia</span>
               </div>
               <div class="card-actions">
                 <a class="btn btn-soft" href="${escapeHtml(detailRoute)}" target="_blank" rel="noopener">Detalles</a>
@@ -922,21 +927,13 @@
       }).join('');
       apiSearchGrid.classList.add('active');
       apiSearchStatus.classList.add('active');
-      apiSearchStatus.textContent = `Busqueda personalizada: ${items.length} resultado${items.length === 1 ? '' : 's'} para "${query}".`;
-    }
-
-    let jadeLocalData = null;
-    async function loadJadeLocalData() {
-      if (jadeLocalData) return jadeLocalData;
-      const res = await fetch('data/viajes.json', { cache: 'no-store' });
-      if (!res.ok) throw new Error('local_data_failed');
-      jadeLocalData = await res.json();
-      return jadeLocalData;
+      apiSearchStatus.textContent = `MegaTravel: ${items.length} resultado${items.length === 1 ? '' : 's'} para "${query}".`;
     }
 
     async function runApiSearch(query) {
       if (!apiSearchGrid || !apiSearchStatus) return;
-      if (query.length < 3) {
+      query = removeMegaTravel(query);
+      if (query.length < 2) {
         apiSearchGrid.classList.remove('active');
         apiSearchGrid.innerHTML = '';
         apiSearchStatus.classList.remove('active');
@@ -946,31 +943,25 @@
       if (searchController) searchController.abort();
       searchController = new AbortController();
       apiSearchStatus.classList.add('active');
-      apiSearchStatus.textContent = `Buscando "${query}" en el catálogo local...`;
+      apiSearchStatus.textContent = `Buscando "${query}" en el catálogo...`;
       try {
-        const data = await loadJadeLocalData();
-        const needle = normalizeSearch(query);
-        const items = (data.viajes || []).filter((item) => {
-          const hay = normalizeSearch([item.mt, item.name, (item.cities || []).join(' '), (item.countries || []).join(' '), item.days + ' dias', item.price_from].join(' '));
-          return needle !== '' && hay.includes(needle);
-        }).map((item) => ({
-          mt: item.mt,
-          name: item.name,
-          description: (((item.cities || []).slice(0, 7).join(', ') || (item.countries || []).join(', ')) + (item.days ? ' · ' + item.days + ' días' : '') + (item.price_from ? ' · desde $' + item.price_from + ' ' + (item.currency || 'USD') : '')),
-          image: item.image || '',
-          detail_url: item.url || '',
-          web_url: item.web_url || ''
-        }));
-        renderApiResults(items, query);
-        apiSearchStatus.textContent = items.length
-          ? `Búsqueda en catálogo local: ${items.length} resultado${items.length === 1 ? '' : 's'} para "${query}".`
-          : `Búsqueda en catálogo local: sin resultados para "${query}".`;
+        const response = await fetch('/api/search?q=' + encodeURIComponent(query), {
+          cache: 'no-store',
+          signal: searchController.signal
+        });
+        if (!response.ok) throw new Error('live_search_unavailable');
+        const live = await response.json();
+        if (live?.ok !== true || !Array.isArray(live.items)) throw new Error('invalid_live_search');
+        renderApiResults(live.items, query);
+        apiSearchStatus.textContent = live.items.length
+          ? `${live.items.length} resultado${live.items.length === 1 ? '' : 's'} para "${query}".`
+          : `No encontramos viajes para "${query}".`;
       } catch (error) {
         if (error.name === 'AbortError') return;
         apiSearchGrid.classList.remove('active');
         apiSearchGrid.innerHTML = '';
         apiSearchStatus.classList.add('active');
-        apiSearchStatus.textContent = 'Búsqueda personalizada no disponible. Mostrando catálogo local.';
+        apiSearchStatus.textContent = 'No se pudo completar la búsqueda. Revisa la conexión y vuelve a intentar.';
       }
     }
 
@@ -984,7 +975,7 @@
     searchInput?.addEventListener('input', () => {
       applyCatalogFilters();
       clearTimeout(searchTimer);
-      const query = searchInput.value.trim();
+      const query = removeMegaTravel(searchInput.value);
       searchTimer = setTimeout(() => runApiSearch(query), 420);
     });
 

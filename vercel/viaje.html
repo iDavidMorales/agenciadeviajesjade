@@ -7,7 +7,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon-180x180.png">
   <link rel="manifest" href="rtk-site.webmanifest">
   <title>Detalle de viaje | Agencia de viajes Jade</title>
-  <meta name="description" content="Detalle del viaje de MegaTravel con Agencia de viajes Jade.">
+  <meta name="description" content="Consulta el itinerario de tu viaje con Agencia de Viajes Jade.">
   <link rel="preconnect" href="https://cdnjs.cloudflare.com">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <style>
@@ -119,6 +119,8 @@
     .card-body{padding:15px;display:flex;flex-direction:column;gap:10px;flex:1}.card h3{font-size:18px;line-height:1.2;margin:0}.route{color:var(--muted);font-size:13px;line-height:1.45}.meta{display:flex;gap:8px;flex-wrap:wrap}.pill{border-radius:999px;background:var(--soft);border:1px solid var(--line);padding:7px 9px;font-size:12px;font-weight:800}.price{margin-top:auto;display:flex;align-items:end;justify-content:space-between;gap:10px}.price strong{font-size:22px}.price span{color:var(--muted);font-size:12px}.card-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
     .services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.service{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px;display:grid;gap:10px}.service i{color:var(--secondary);font-size:22px}.service strong{font-size:15px}
     .footer{padding:26px 18px;background:var(--dark);color:white}.footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}.footer a{color:white;text-decoration:none}.small{font-size:12px;color:rgba(255,255,255,.68);margin-top:4px}
+    .site-feedback{padding:24px 18px 96px;background:#f1f4e9;border-top:1px solid var(--line)}.site-feedback .wrap{max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:18px}.site-feedback-copy{display:grid;gap:5px}.site-feedback-kicker{color:var(--secondary);font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase}.site-feedback h2{margin:0;font-size:clamp(1.1rem,2.5vw,1.5rem)}.site-feedback p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}.site-feedback-link{flex:0 0 auto}
+    @media(max-width:620px){.site-feedback .wrap{align-items:flex-start;flex-direction:column}.site-feedback-link{width:100%}}
     @media(max-width:900px){.hero-inner{grid-template-columns:1fr}.quick-card{max-width:520px}.catalog-tools{grid-template-columns:1fr}.destination-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.services{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:620px){.topbar-inner{align-items:flex-start}.nav-actions .btn-soft{display:none}.hero{min-height:auto;padding-top:34px}.hero:before{background:rgba(255,255,255,.86)}.hero-actions,.card-actions{grid-template-columns:1fr;display:grid}.metrics{grid-template-columns:1fr 1fr}.travel-slider-section{padding:22px 0 26px}.travel-slider-section .slider-shell{width:100%;max-width:none}.travel-slider-section .slider-bar{padding:0 16px;align-items:flex-start;margin-bottom:12px}.travel-slider-section .slider-bar p{font-size:13px;line-height:1.4;margin:6px 0 0}.package-carousel{padding:0}.travel-slider-section .travel-slider{grid-auto-columns:100%;padding:2px 0 10px}.slide-card{width:100%;height:auto;aspect-ratio:4/3;max-height:none;border-radius:0;box-shadow:none}.slide-card img.slide-blur{filter:blur(15px) brightness(.72) saturate(.78);opacity:.5}.slide-card:after{height:92px}.package-carousel .package-arrow{width:34px;height:34px;background:rgba(255,255,255,.86);backdrop-filter:blur(8px)}.package-carousel .package-arrow.prev{left:9px}.package-carousel .package-arrow.next{right:9px}.slide-info{left:12px;right:12px;bottom:11px;gap:7px;align-items:center}.slide-open{max-width:49%;min-height:34px;padding:7px 9px;font-size:12px;line-height:1.15}.slide-copy{gap:5px}.slide-info h3{font-size:19px}.slide-pill{font-size:11px;padding:5px 8px}.section-head{display:block}.destination-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid,.services{grid-template-columns:1fr}.btn{width:100%}.nav-actions{min-width:122px}.nav-actions .btn-wa{width:auto}.nav-actions .btn-mail{display:none}h1{font-size:3rem}}
     @media(min-width:621px){.slider-bar p{color:var(--muted);margin:8px 0 0;line-height:1.45}.travel-slider-section{padding-top:30px;padding-bottom:30px;background:linear-gradient(180deg,#fff 0%,#f8f9f5 100%)}.quick-card{border-radius:16px}.card,.service{border-radius:14px}}
@@ -149,15 +151,25 @@
     <div class="viaje-frame-wrap">
       <a href="index.html">&larr; Volver al catálogo</a>
       <h1 id="viajeTitle">Detalle del viaje</h1>
-      <p id="viajeMeta">Cargando el itinerario de MegaTravel...</p>
-      <iframe class="viaje-frame" id="viajeFrame" title="Detalle del viaje en MegaTravel" src="about:blank"></iframe>
+      <p id="viajeMeta">Cargando el itinerario...</p>
+      <iframe class="viaje-frame" id="viajeFrame" title="Itinerario del viaje" src="about:blank"></iframe>
       <div class="viaje-actions">
         <a class="btn btn-wa" id="viajeQuote" href="https://wa.me/529986180380?text=Hola%20Jade%2C%20quiero%20cotizar%20un%20viaje" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>Cotizar por WhatsApp</a>
-        <a class="btn btn-soft" id="viajeDirect" href="https://www.megatravel.com.mx/" target="_blank" rel="noopener">Abrir en MegaTravel</a>
+        <a class="btn btn-soft" id="viajeDirect" href="https://www.megatravel.com.mx/" target="_blank" rel="noopener">Abrir itinerario</a>
       </div>
-      <p class="small" style="color:var(--muted)">El detalle se muestra dentro del marco de MegaTravel, igual que en el sitio en vivo (viaje.php). Si el marco no carga, usa el botón de MegaTravel.</p>
+      <p class="small" style="color:var(--muted)">El itinerario se muestra en un marco externo. Si no carga, usa el botón «Abrir itinerario».</p>
     </div>
   </main>
+  <section class="site-feedback" aria-label="Help Center y comentarios de la página">
+    <div class="wrap">
+      <div class="site-feedback-copy">
+        <span class="site-feedback-kicker">Help Center</span>
+        <h2>¿Tienes comentarios sobre este viaje?</h2>
+        <p>Envíanos una sugerencia o reporta un problema de esta página.</p>
+      </div>
+      <a class="btn btn-primary site-feedback-link" id="helpCenterLink" href="https://rtk-help-center.vercel.app/p/agencia-de-viajes-jade?project=agencia-de-viajes-jade" target="_blank" rel="noopener noreferrer" aria-label="Enviar comentarios de esta página al Help Center">Enviar comentario <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+    </div>
+  </section>
   <footer class="footer">
     <div class="wrap">
       <div>
@@ -172,13 +184,20 @@
   <script>
     (function () {
       const params = new URLSearchParams(window.location.search);
-      const label = params.get('label') || 'Detalle del viaje';
+      const label = (params.get('label') || 'Detalle del viaje').replace(/\bmega\s*travel\b/gi, '').replace(/\s{2,}/g, ' ').trim();
       const iframeUrl = params.get('url_iframe') || '';
       const destId = params.get('destId') || '';
+      const helpCenterUrl = new URL('https://rtk-help-center.vercel.app/p/agencia-de-viajes-jade');
+      const currentPage = window.location.href;
+      helpCenterUrl.searchParams.set('project', 'agencia-de-viajes-jade');
+      helpCenterUrl.searchParams.set('source_url', currentPage);
+      helpCenterUrl.searchParams.set('fix_url', currentPage);
+      helpCenterUrl.searchParams.set('fix_title', (label || 'Detalle del viaje') + ' · Agencia de Viajes Jade');
+      document.getElementById('helpCenterLink').href = helpCenterUrl.toString();
       document.getElementById('viajeTitle').textContent = label;
       document.getElementById('viajeMeta').textContent = destId
-        ? 'Destino ' + destId + ' · Itinerario oficial de MegaTravel.'
-        : 'Itinerario oficial de MegaTravel.';
+        ? 'Destino ' + destId + ' · Itinerario oficial.'
+        : 'Itinerario oficial.';
       if (iframeUrl) {
         document.getElementById('viajeFrame').src = iframeUrl;
         document.getElementById('viajeDirect').href = iframeUrl;
