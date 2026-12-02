@@ -1,0 +1,1085 @@
+{
+  "fuente": "API pública de MegaTravel https://www.megatravel.com.mx/api/travels?Dest=ofertas (generada 2026-12-02 14:08:40); verificada en vivo en agenciadeviajesjade.com el 2 dic 2026 16:24 (21 viajes, mismos IDs, precios, días e impuestos). Los 44 enlaces vienen de viajes.json (copia local 27 nov 2026).",
+  "actualizado": "02/12/2026",
+  "viajes_total": 21,
+  "viajes": [
+    {
+      "mt": "20298",
+      "slug": "islas-griegas-y-balcanes-al-completo",
+      "name": "Islas Griegas y Balcanes Al Completo.",
+      "days": 15,
+      "price_from": 1599,
+      "taxes": 999,
+      "currency": "USD",
+      "cities": [
+        "El Pireo",
+        "Mikonos",
+        "Santorini",
+        "Rodas",
+        "Kusadasi",
+        "Patmos",
+        "Yánina",
+        "Tirana",
+        "Shkoder",
+        "Ohrid",
+        "Skopje",
+        "Belgrado"
+      ],
+      "countries": [
+        "Grecia",
+        "Turquía",
+        "Albania",
+        "Macedonia del Norte",
+        "Serbia"
+      ],
+      "image": "https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20298-1024x575_6abaf89f41f49.webp",
+      "url": "https://www.megatravel.com.mx/tools/circuito.php?domi=&domiviaja=&viaje=20298&txtColor=2b3e36&thBG=2b3e36&thTxColor=ffffff&ff=9",
+      "web_url": "https://www.megatravel.com.mx/viaje/islas-griegas-y-balcanes-al-completo-20298.html",
+      "api_url": "https://www.megatravel.com.mx/api/circuito?viaje=20298",
+      "department": "moriente"
+    },
+    {
+      "mt": "20150",
+      "slug": "turquia-con-islas-griegas-en-crucero-de-03-noches",
+      "name": "Turquía con Islas Griegas en Crucero de 03 Noches.",
+      "days": 15,
+      "price_from": 1299,
+      "taxes": 999,
+      "currency": "USD",
+      "cities": [
+        "Estambul",
+        "Bursa",
+        "Kusadasi",
+        "Patmos",
+        "El Pireo",
+        "Mikonos",
+        "Santorini",
+        "Selcuk",
+        "Pamukkale",
+        "Capadocia",
+        "Ankara"
+      ],
+      "countries": [
+        "Turquía",
+        "Grecia"
+      ],
+      "image": "https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20150-1024x575_6abb01aec5a55.webp",
+      "url": "https://www.megatravel.com.mx/tools/circuito.php?domi=&domiviaja=&viaje=20150&txtColor=2b3e36&thBG=2b3e36&thTxColor=ffffff&ff=9",
+      "web_url": "https://www.megatravel.com.mx/viaje/turquia-con-islas-griegas-en-crucero-de-03-noches-20150.html",
+      "api_url": "https://www.megatravel.com.mx/api/circuito?viaje=20150",
+      "department": "moriente"
+    },
+    {
+      "mt": "20152",
+      "slug": "turquia-con-islas-griegas-en-crucero-de-04-noches",
+      "name": "Turquia con Islas Griegas en Crucero de 04 Noches.",
+      "days": 15,
+      "price_from": 1399,
+      "taxes": 999,
+      "currency": "USD",
+      "cities": [
+        "Estambul",
+        "Ankara",
+        "Capadocia",
+        "Pamukkale",
+        "Selcuk",
+        "Kusadasi",
+        "Patmos",
+        "El Pireo",
+        "Mikonos",
+        "Santorini",
+        "Rodas",
+        "Bursa"
+      ],
+      "countries": [
+        "Turquía",
+        "Grecia"
+      ],
+      "image": "https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20152-1024x575_6abb018c6b71a.webp",
+      "url": "https://www.megatravel.com.mx/tools/circuito.php?domi=&domiviaja=&viaje=20152&txtColor=2b3e36&thBG=2b3e36&thTxColor=ffffff&ff=9",
+      "web_url": "https://www.megatravel.com.mx/viaje/turquia-con-islas-griegas-en-crucero-de-04-noches-20152.html",
+      "api_url": "https://www.megatravel.com.mx/api/circuito?viaje=20152",
+      "department": "moriente"
+    },
+    {
+      "mt": "20287",
+      "slug": "estambul-crucero-islas-griegas-y-dubai",
+      "name": "Estambul, Crucero Islas Griegas y Dubái.",
+      "days": 17,
+      "price_from": 1499,
+      "taxes": 999,
+      "currency": "USD",
+      "cities": [
+        "Estambul",
+        "Bursa",
+        "Kusadasi",
+        "Patmos",
+        "El Pireo",
+        "Mikonos",
+        "Santorini",
+        "Rodas",
+        "Dubái"
+      ],
+      "countries": [
+        "Turquía",
+        "Grecia",
+        "Emiratos Árabes Unidos"
+      ],
+      "image": "https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20287-1024x575_6abafe7a75417.webp",
+      "url": "https://www.megatravel.com.mx/tools/circuito.php?domi=&domiviaja=&viaje=20287&txtColor=2b3e36&thBG=2b3e36&thTxColor=ffffff&ff=9",
+      "web_url": "https://www.megatravel.com.mx/viaje/estambul-crucero-islas-griegas-y-dubai-20287.html",
+      "api_url": "https://www.megatravel.com.mx/api/circuito?viaje=20287",
+      "department": "moriente"
+    },
+    {
+      "mt": "20504",
+      "slug": "fantasias-balcanicas-e-islas-griegas",
+      "name": "Fantasías Balcánicas e Islas Griegas.",
+      "days": 15,
+      "price_from": 1499,
+      "taxes": 999,
+      "currency": "USD",
+      "cities": [
+        "El Pireo",
+        "Mikonos",
+        "Santorini",
+        "Kusadasi",
+        "Patmos",
+        "Tesalónica",
+        "Skopje",
+        "Sofia",
+        "Bucarest"
+      ],
+      "countries": [
+        "Grecia",
+        "Turquía",
+        "Macedonia del Norte",
+        "Bulgaria",
+        "Rumania"
+      ],
+      "image": "https://one.cdnmega.com/images/viajes/covers/20504-fantasias-balcanicas-e-islas-griegas-1024x575_66db54e6a3d4a.webp",
+      "url": "https://www.megatravel.com.mx/tools/circuito.php?domi=&domiviaja=&viaje=20504&txtColor=2b3e36&thBG=2b3e36&thTxColor=ffffff&ff=9",
+      "web_url": "https://www.megatravel.com.mx/viaje/fantasias-balcanicas-e-islas-griegas-20504.html",
+      "api_url": "https://www.megatravel.com.mx/api/circuito?viaje=20504",
+      "department": "moriente"
+    },
+    {
+      "mt": "20295",
+      "slug": "islas-griegas-y-el-corazon-de-los-balcanes",
+      "name": "Islas Griegas y El Corazón de Los Balcanes.",
+      "days": 15,
+      "price_from": 1599,
+      "taxes": 999,
+      "currency": "USD",
+      "cities": [
+        "El Pireo",
+        "Mikonos",
+        "Santorini",
+        "Kusadasi",
+        "Patmos",
+        "Yánina",
+        "Tirana",
+        "Shkoder",
+        "Ohrid",
+        "Skopje",
+        "Belgrado"
+      ],
+      "countries": [
+        "Grecia",
+        "Turquía",
+        "Albania",
+        "Macedonia del Norte",
+        "Serbia"
+      ],
+      "image": "https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20295-1024x575_6abafbfe346bf.webp",
+      "url": "https://www.megatravel.com.mx/tools/circuito.php?domi=&domiviaja=&viaje=20295&txtColor=2b3e36&thBG=2b3e36&thTxColor=ffffff&ff=9",
+      "web_url": "https://www.megatravel.com.mx/viaje/islas-griegas-y-el-corazon-de-los-balcanes-20295.html",
+      "api_url": "https://www.megatravel.com.mx/api/circuito?viaje=20295",
+      "department": "moriente"
+    },
+    {
+      "mt": "20297",
+      "slug": "magia-en-los-balcanes-con-islas-griegas",
+      "name": "Magia en Los Balcanes con Islas Griegas.",
+      "days": 15,
+      "price_from": 1599,
+      "taxes": 999,
+      "currency": "USD",
+      "cities": [
+        "Bucarest",
+        "Sofia",
+        "Skopje",
+        "Tesalónica",
+        "El Pireo",
+        "Mikonos",
+        "Santorini",
+        "Rodas",
+        "Kusadasi",
+        "Patmos"
+      ],
+      "countries": [
+        "Rumania",
+        "Bulgaria",
+        "Macedonia del Norte",
+        "Grecia",
+        "Turquía"
+      ],
+      "image": "https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20297-1024x575_6abaf6603bdf5.webp",
+      "url": "https://www.megatravel.com.mx/tools/circuito.php?domi=&domiviaja=&viaje=20297&txtColor=2b3e36&thBG=2b3e36&thTxColor=ffffff&ff=9",
+      "web_url": "https://www.megatravel.com.mx/viaje/magia-en-los-balcanes-con-islas-griegas-20297.html",
+      "api_url": "https://www.megatravel.com.mx/api/circuito?viaje=20297",
+      "department": "moriente"
+    },
+    {
+      "mt": "50501",
+      "slug": "el-triangulo-centroamericano-ii",
+      "name": "El Triángulo Centroaméricano II.",
+      "days": 8,
+      "price_from": 799,
+      "taxes": 299,
+      "currency": "USD",
+      "cities": [
+        "San Salvador",
+        "Copán",
+        "Antigua Guatemala",
+        "Panajachel",
+        "Guatemala",
+        "Santa Ana"
+      ],
+      "countries": [
+        "El Salvador",
+        "Honduras",
+        "Guatemala"
+      ],
+      "image": "https://one.cdnmega.com/images/viajes/covers/50501-el-triangulo-centroamericano-ii-1024x575_6abecf011d7cf.webp",
+      "url": "https://www.megatravel.com.mx/tools/circuito.php?domi=&domiviaja=&viaje=50501&txtColor=2b3e36&thBG=2b3e36&thTxColor=ffffff&ff=9",
+      "web_url": "https://www.megatravel.com.mx/viaje/el-triangulo-centroamericano-ii-50501.html",
+      "api_url": "https://www.megatravel.com.mx/api/circuito?viaje=50501",
+      "department": "camerica"
+    },
+    {
+      "mt": "36007",
+      "slug": "china-inmortal-y-mongolia-tierras-de-genghis-khan",
+      "name": "China Inmortal y Mongolia, Tierras de Genghis Khan.",
+      "days": 15,
+      "price_from": 2999,
+      "taxes": 999,
+      "currency": "USD",
+      "cities": [
+        "Shanghai",
+        "Xi'an",
+        "Beijing",
+        "Ulán Bator"
+      ],
+      "countries": [
+        "China",
+        "Mongolia"
+      ],
+      "image": "https://one.cdnmega.com/images/viajes/covers/36007-china-inmortal-y-mongolia-tierras-de-genghis-khan-1024x575-copia_6aee5f6f0a34e.webp",
+      "url": "https://www.megatravel.com.mx/tools/circuito.php?domi=&domiviaja=&viaje=36007&txtColor=2b3e36&thBG=2b3e36&thTxColor=ffffff&ff=9",
+      "web_url": "https://www.megatravel.com.mx/viaje/china-inmortal-y-mongolia-tierras-de-genghis-khan-36007.html",
+      "api_url": "https://www.megatravel.com.mx/api/circuito?viaje=36007",
+      "department": "asia"
+    },
+    {
+      "mt": "20503",
+      "slug": "estrellas-balcanicas-e-islas-griegas",
+      "name": "Estrellas Balcánicas e Islas Griegas.",
+      "days": 15,
+      "price_from": 1599,
+      "taxes": 999,
+      "currency": "USD",
+      "cities": [
+        "Bucarest",
+        "Sofia",
+        "Skopje",
+        "Tesalónica",
+        "El Pireo",
+        "Mikonos",
+        "Santorini",
+        "Kusadasi",
+        "Patmos"
+      ],
+      "countries": [
+        "Rumania",
+        "Bulgaria",
+        "Macedonia del Norte",
+        "Grecia",
+        "Turquía"
+      ],
+      "image": "https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20503-1024x575_6abaf91428ab3.webp",
+      "url": "https://www.megatravel.com.mx/tools/circuito.php?domi=&domiviaja=&viaje=20503&txtColor=2b3e36&thBG=2b3e36&thTxColor=ffffff&ff=9",
+      "web_url": "https://www.megatravel.com.mx/viaje/estrellas-balcanicas-e-islas-griegas-20503.html",
+      "api_url": "https://www.megatravel.com.mx/api/circuito?viaje=20503",
+      "department": "moriente"
+    },
+    {
+      "mt": "30261",
+      "slug": "mega-tailandia-con-estambul",
+      "name": "Mega Tailandia con Estambul.",
+      "days": 13,
+      "price_from": 999,
+      "taxes": 999,
+      "currency": "USD",
+      "cities": [
+        "Chiang Mai",
+        "Estambul",
+        "Bangkok",
+        "Ayutthaya",
+        "Lopburi",
+        "Phitsanuloke",
+        "Sukhothai",
+        "Chiang Rai"
+      ],
+      "countries": [
+        "Turquía",
+        "Tailandia"
+      ],
+      "image": "https://one.cdnmega.com/images/viajes/covers/30261-mega-tailandia-c-estambul-1024x575-2_6a5fb9c946cf1.webp",
+      "url": "https://www.megatravel.com.mx/tools/circuito.php?domi=&domiviaja=&viaje=30261&txtColor=2b3e36&thBG=2b3e36&thTxColor=ffffff&ff=9",
+      "web_url": "https://www.megatravel.com.mx/viaje/mega-tailandia-con-estambul-30261.html",
+      "api_url": "https://www.megatravel.com.mx/api/circuito?viaje=30261",
+      "department": "asia"
+    },
+    {
+      "mt": "30026",
+      "slug": "mega-tailandia",
+      "name": "Mega Tailandia.",
+      "days": 11,
+      "price_from": 999,
+      "taxes": 999,
+      "currency": "USD",
+      "cities": [
+        "Bangkok",
+        "Ayutthaya",
+        "Lopburi",
+        "Phitsanuloke",
+        "Sukhothai",
+        "Chiang Rai",
+        "Chiang Mai"
+      ],
+      "countries": [
+        "Tailandia"
+      ],
+      "image": "https://one.cdnmega.com/images/viajes/covers/30026-mega-tailandia-1024x575_6a5a5c5e67d1d.webp",
+      "url": "https://www.megatravel.com.mx/tools/circuito.php?domi=&domiviaja=&viaje=30026&txtColor=2b3e36&thBG=2b3e36&thTxColor=ffffff&ff=9",
+      "web_url": "https://www.megatravel.com.mx/viaje/mega-tailandia-30026.html",
+      "api_url": "https://www.megatravel.com.mx/api/circuito?viaje=30026",
+      "department": "asia"
+    },
+    {
+      "mt": "30281",
+      "slug": "contrastes-de-asia-india-nepal-y-tailandia",
+      "name": "Contrastes de Asia: India, Nepal y Tailandia.",
+      "days": 19,
+      "price_from": 2399,
+      "taxes": 999,
+      "currency": "USD",
+      "cities": [
+        "Nueva Delhi",
+        "Jaipur",
+        "Amber",
+        "Agra",
+        "Katmandu",
+        "Bangkok",
+        "Ayutthaya",
+        "Lopburi",
+        "Phitsanuloke",
+        "Sukhothai",
+        "Chiang Rai",
+        "Chiang Mai"
+      ],
+      "countries": [
+        "India",
+        "Nepal",
+        "Tailandia"
+      ],
+      "image": "https://one.cdnmega.com/images/viajes/covers/30281-contrastes-asia-india-nepal-tailandia-1024x575_6ab44e3b012c7.webp",
+      "url": "https://www.megatravel.com.mx/tools/circuito.php?domi=&domiviaja=&viaje=30281&txtColor=2b3e36&thBG=2b3e36&thTxColor=ffffff&ff=9",
+      "web_url": "https://www.megatravel.com.mx/viaje/contrastes-de-asia-india-nepal-y-tailandia-30281.html",
+      "api_url": "https://www.megatravel.com.mx/api/circuito?viaje=30281",
+      "department": "asia"
+    },
+    {
+      "mt": "36006",
+      "slug": "maravillas-exoticas-india-sri-lanka-maldivas-by-exa",
+      "name": "Maravillas Exóticas India, Sri- Lanka, Maldivas By Exa.",
+      "days": 18,
+      "price_from": 3299,
+      "taxes": 999,
+      "currency": "USD",
+      "cities": [
+        "Nueva Delhi",
+        "Jaipur",
+        "Amber",
+        "Agra",
+        "Delhi",
+        "Colombo",
+        "Habarana",
+        "Polonnaruwa",
+        "Minneriya",
+        "Dambulla",
+        "Matale",
+        "Kandy",
+        "Male"
+      ],
+      "countries": [
+        "India",
+        "Sri Lanka",
+        "Maldivas"
+      ],
+      "image": "https://one.cdnmega.com/images/viajes/covers/36006-maravillasexoticas-1024x575-2_6aee614330def.webp",
+      "url": "https://www.megatravel.com.mx/tools/circuito.php?domi=&domiviaja=&viaje=36006&txtColor=2b3e36&thBG=2b3e36&thTxColor=ffffff&ff=9",
+      "web_url": "https://www.megatravel.com.mx/viaje/maravillas-exoticas-india-sri-lanka-maldivas-by-exa-36006.html",
+      "api_url": "https://www.megatravel.com.mx/api/circuito?viaje=36006",
+      "department": "asia"
+    },
+    {
+      "mt": "30284",
+      "slug": "odisea-asiatica-y-dragones-de-komodo",
+      "name": "Odisea Asiática y Dragones de Komodo.",
+      "days": 18,
+      "price_from": 1999,
+      "taxes": 999,
+      "currency": "USD",
+      "cities": [
+        "Bangkok",
+        "Bali",
+        "Labuan Bajo",
+        "Isla Komodo",
+        "Singapur"
+      ],
+      "countries": [
+        "Tailandia",
+        "Singapur",
+        "Indonesia"
+      ],
+      "image": "https://one.cdnmega.com/images/viajes/covers/30284-odisea-asiatica-y-dragones-de-komodo-1024x575_6ab3feb507a33.webp",
+      "url": "https://www.megatravel.com.mx/tools/circuito.php?domi=&domiviaja=&viaje=30284&txtColor=2b3e36&thBG=2b3e36&thTxColor=ffffff&ff=9",
+      "web_url": "https://www.megatravel.com.mx/viaje/odisea-asiatica-y-dragones-de-komodo-30284.html",
+      "api_url": "https://www.megatravel.com.mx/api/circuito?viaje=30284",
+      "department": "asia"
+    },
+    {
+      "mt": "52329",
+      "slug": "colombia-camino-hacia-el-dorado",
+      "name": "Colombia, camino hacia El Dorado.",
+      "days": 10,
+      "price_from": 999,
+      "taxes": 499,
+      "currency": "USD",
+      "cities": [
+        "Medellín",
+        "Eje Cafetero",
+        "Cartagena",
+        "Bogotá"
+      ],
+      "countries": [
+        "Colombia"
+      ],
+      "image": "https://one.cdnmega.com/images/viajes/covers/52329-colombia-camino-hacia-el-dorado-1024x575_69c1bc2c54bbe.webp",
+      "url": "https://www.megatravel.com.mx/tools/circuito.php?domi=&domiviaja=&viaje=52329&txtColor=2b3e36&thBG=2b3e36&thTxColor=ffffff&ff=9",
+      "web_url": "https://www.megatravel.com.mx/viaje/colombia-camino-hacia-el-dorado-52329.html",
+      "api_url": "https://www.megatravel.com.mx/api/circuito?viaje=52329",
+      "department": "sudamerica"
+    },
+    {
+      "mt": "30237",
+      "slug": "herencia-asiatica-china-y-tailandia",
+      "name": "Herencia Asiática: China y Tailandia.",
+      "days": 17,
+      "price_from": 2299,
+      "taxes": 999,
+      "currency": "USD",
+      "cities": [
+        "Beijing",
+        "Xi'an",
+        "Bangkok",
+        "Chiang Rai",
+        "Chiang Mai",
+        "Sukhothai",
+        "Phitsanuloke",
+        "Ayutthaya",
+        "Lopburi",
+        "Shanghai"
+      ],
+      "countries": [
+        "China",
+        "Tailandia"
+      ],
+      "image": "https://one.cdnmega.com/images/viajes/covers/30237-herenciaasiatica-1024x575_69c591e15391e.webp",
+      "url": "https://www.megatravel.com.mx/tools/circuito.php?domi=&domiviaja=&viaje=30237&txtColor=2b3e36&thBG=2b3e36&thTxColor=ffffff&ff=9",
+      "web_url": "https://www.megatravel.com.mx/viaje/herencia-asiatica-china-y-tailandia-30237.html",
+      "api_url": "https://www.megatravel.com.mx/api/circuito?viaje=30237",
+      "department": "asia"
+    },
+    {
+      "mt": "30220",
+      "slug": "japon-y-tailandia-un-puente-cultural",
+      "name": "Japón y Tailandia, un Puente Cultural.",
+      "days": 16,
+      "price_from": 2599,
+      "taxes": 999,
+      "currency": "USD",
+      "cities": [
+        "Tokio",
+        "Kyoto",
+        "Osaka",
+        "Bangkok",
+        "Ayutthaya",
+        "Lopburi",
+        "Phitsanuloke",
+        "Sukhothai",
+        "Chiang Rai",
+        "Chiang Mai"
+      ],
+      "countries": [
+        "Japon",
+        "Tailandia"
+      ],
+      "image": "https://one.cdnmega.com/images/viajes/covers/30220-japon-y-tailandia-un-puente-cultural-1024x575_685492baee8aa.webp",
+      "url": "https://www.megatravel.com.mx/tools/circuito.php?domi=&domiviaja=&viaje=30220&txtColor=2b3e36&thBG=2b3e36&thTxColor=ffffff&ff=9",
+      "web_url": "https://www.megatravel.com.mx/viaje/japon-y-tailandia-un-puente-cultural-30220.html",
+      "api_url": "https://www.megatravel.com.mx/api/circuito?viaje=30220",
+      "department": "asia"
+    },
+    {
+      "mt": "50555",
+      "slug": "gran-tour-de-centroamerica",
+      "name": "Gran Tour de Centroamérica.",
+      "days": 15,
+      "price_from": 1599,
+      "taxes": 499,
+      "currency": "USD",
+      "cities": [
+        "San Salvador",
+        "Copán",
+        "Santa Ana",
+        "Guatemala",
+        "Panajachel",
+        "Antigua Guatemala",
+        "Panamá",
+        "San José"
+      ],
+      "countries": [
+        "El Salvador",
+        "Honduras",
+        "Guatemala",
+        "Panamá",
+        "Costa Rica"
+      ],
+      "image": "https://one.cdnmega.com/images/viajes/covers/50555-gran-tour-centroamerica-1080x1920-01-68eef0f0baeab_68f6545b810d5.webp",
+      "url": "https://www.megatravel.com.mx/tools/circuito.php?domi=&domiviaja=&viaje=50555&txtColor=2b3e36&thBG=2b3e36&thTxColor=ffffff&ff=9",
+      "web_url": "https://www.megatravel.com.mx/viaje/gran-tour-de-centroamerica-50555.html",
+      "api_url": "https://www.megatravel.com.mx/api/circuito?viaje=50555",
+      "department": "camerica"
+    },
+    {
+      "mt": "52103",
+      "slug": "vive-la-magia-del-peru",
+      "name": "Vive la Magia del Perú.",
+      "days": 9,
+      "price_from": 999,
+      "taxes": 499,
+      "currency": "USD",
+      "cities": [
+        "Lima",
+        "Cusco",
+        "Koricancha",
+        "Valle Sagrado de Los Incas",
+        "Pisac",
+        "Maras",
+        "Moray",
+        "Ollantaytambo",
+        "Machu Picchu"
+      ],
+      "countries": [
+        "Perú"
+      ],
+      "image": "https://one.cdnmega.com/images/viajes/covers/52103-vive-la-magia-del-peru-1024x575-3_6942e7faf3ed2.webp",
+      "url": "https://www.megatravel.com.mx/tools/circuito.php?domi=&domiviaja=&viaje=52103&txtColor=2b3e36&thBG=2b3e36&thTxColor=ffffff&ff=9",
+      "web_url": "https://www.megatravel.com.mx/viaje/vive-la-magia-del-peru-52103.html",
+      "api_url": "https://www.megatravel.com.mx/api/circuito?viaje=52103",
+      "department": "sudamerica"
+    },
+    {
+      "mt": "20110",
+      "slug": "magia-turca",
+      "name": "Magia Turca.",
+      "days": 13,
+      "price_from": 699,
+      "taxes": 999,
+      "currency": "USD",
+      "cities": [
+        "Estambul",
+        "Ankara",
+        "Capadocia",
+        "Pamukkale",
+        "Selcuk",
+        "Kusadasi",
+        "Bursa"
+      ],
+      "countries": [
+        "Turquía"
+      ],
+      "image": "https://one.cdnmega.com/images/viajes/covers/20110-magia-turca1024x575_680bdcf17e29c.webp",
+      "url": "https://www.megatravel.com.mx/tools/circuito.php?domi=&domiviaja=&viaje=20110&txtColor=2b3e36&thBG=2b3e36&thTxColor=ffffff&ff=9",
+      "web_url": "https://www.megatravel.com.mx/viaje/magia-turca-20110.html",
+      "api_url": "https://www.megatravel.com.mx/api/circuito?viaje=20110",
+      "department": "moriente"
+    }
+  ],
+  "paquetes_europa_2027": [
+    {
+      "title": "Europa Especial",
+      "duration": "17 días",
+      "badges": [
+        "Salida especial",
+        "Salida grupal · 16 octubre 2027"
+      ],
+      "image": "assets/paquetes-europa-2027/europa-madrid.jpg",
+      "pdf": "assets/paquetes-europa-2027/europa-divina-17-dias.pdf",
+      "alt": "Madrid, paquete Europa Divina 2027"
+    },
+    {
+      "title": "Gran Tour de Europa con Harry Potter",
+      "duration": "19 días",
+      "badges": [
+        "Europa 2027"
+      ],
+      "image": "assets/paquetes-europa-2027/gran-tour-harry-potter.jpg",
+      "pdf": "assets/paquetes-europa-2027/gran-tour-europa-harry-potter-19-dias.pdf",
+      "alt": "Gran Tour de Europa con Harry Potter 2027"
+    },
+    {
+      "title": "Alemania",
+      "duration": "11 días",
+      "badges": [
+        "Salida especial",
+        "Salida grupal · 01 agosto 2027"
+      ],
+      "image": "assets/paquetes-europa-2027/alemania-munich.jpg",
+      "pdf": "assets/paquetes-europa-2027/alemania-11-dias.pdf",
+      "alt": "Múnich, paquete Alemania 2027"
+    }
+  ],
+  "destinos": [
+    {
+      "name": "Mejores ofertas",
+      "icon": "fa-star",
+      "url": "https://www.megatravel.com.mx/tools/ofertas-viaje.php",
+      "style": "offer"
+    },
+    {
+      "name": "Promociones vigentes",
+      "icon": "fa-tags",
+      "url": "https://www.megatravel.com.mx/tools/vi.php"
+    },
+    {
+      "name": "Europa",
+      "icon": "fa-landmark",
+      "url": "https://www.megatravel.com.mx/tools/vi.php",
+      "dest": 1
+    },
+    {
+      "name": "Medio Oriente",
+      "icon": "fa-mosque",
+      "url": "https://www.megatravel.com.mx/tools/vi.php",
+      "dest": 2
+    },
+    {
+      "name": "Canada",
+      "icon": "fa-tree",
+      "url": "https://www.megatravel.com.mx/tools/vi.php",
+      "dest": 3
+    },
+    {
+      "name": "Asia",
+      "icon": "fa-torii-gate",
+      "url": "https://www.megatravel.com.mx/tools/vi.php",
+      "dest": 4
+    },
+    {
+      "name": "Africa",
+      "icon": "fa-earth-africa",
+      "url": "https://www.megatravel.com.mx/tools/vi.php",
+      "dest": 5
+    },
+    {
+      "name": "Pacifico",
+      "icon": "fa-water",
+      "url": "https://www.megatravel.com.mx/tools/vi.php",
+      "dest": 6
+    },
+    {
+      "name": "Sudamerica",
+      "icon": "fa-mountain-sun",
+      "url": "https://www.megatravel.com.mx/tools/vi.php",
+      "dest": 7
+    },
+    {
+      "name": "Estados Unidos",
+      "icon": "fa-city",
+      "url": "https://www.megatravel.com.mx/tools/vi.php",
+      "dest": 8
+    },
+    {
+      "name": "Centroamerica",
+      "icon": "fa-leaf",
+      "url": "https://www.megatravel.com.mx/tools/vi.php",
+      "dest": 9
+    },
+    {
+      "name": "Cuba y Caribe",
+      "icon": "fa-umbrella-beach",
+      "url": "https://www.megatravel.com.mx/tools/vi.php",
+      "dest": 10
+    },
+    {
+      "name": "Nacionales",
+      "icon": "fa-location-dot",
+      "url": "https://www.megatravel.com.mx/tools/vi.php",
+      "dest": 11
+    },
+    {
+      "name": "Eventos especiales",
+      "icon": "fa-champagne-glasses",
+      "url": "https://www.megatravel.com.mx/tools/vi.php",
+      "dest": 12
+    },
+    {
+      "name": "Cruceros",
+      "icon": "fa-ship",
+      "url": "https://www.megatravel.com.mx/tools/vi.php",
+      "dest": 13
+    }
+  ],
+  "config": {
+    "telefono": "998 618 0380",
+    "whatsapp": "529986180380",
+    "email": "agenciadeviajesjade@gmail.com",
+    "logo": "https://i.imgur.com/4AScgSD.png",
+    "video_slider": [
+      {
+        "url": "https://i.imgur.com/CUWsH1t.mp4",
+        "post": "https://routicket.com/status.html?id_status=320042",
+        "title": "Inspiracion para tu proximo viaje"
+      },
+      {
+        "url": "https://i.imgur.com/r0EuSrk.mp4",
+        "post": "https://routicket.com/status.html?id_status=320041",
+        "title": "Descubre nuevas experiencias"
+      }
+    ]
+  },
+  "enlaces": [
+    {
+      "destId": "100",
+      "label": "Islas%20Griegas%20y%20Balcanes%20Al%20Completo.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=100&label=Islas%20Griegas%20y%20Balcanes%20Al%20Completo.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20298%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20298%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": ""
+    },
+    {
+      "destId": "100",
+      "label": "Turqu%C3%ADa%20con%20Islas%20Griegas%20en%20Crucero%20de%2003%20Noches.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=100&label=Turqu%C3%ADa%20con%20Islas%20Griegas%20en%20Crucero%20de%2003%20Noches.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20150%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20150%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20298-1024x575_6abaf89f41f49.webp"
+    },
+    {
+      "destId": "100",
+      "label": "Turquia%20con%20Islas%20Griegas%20en%20Crucero%20de%2004%20Noches.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=100&label=Turquia%20con%20Islas%20Griegas%20en%20Crucero%20de%2004%20Noches.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20152%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20152%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20150-1024x575_6abb01aec5a55.webp"
+    },
+    {
+      "destId": "100",
+      "label": "Estambul%2C%20Crucero%20Islas%20Griegas%20y%20Dub%C3%A1i.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=100&label=Estambul%2C%20Crucero%20Islas%20Griegas%20y%20Dub%C3%A1i.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20287%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20287%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20152-1024x575_6abb018c6b71a.webp"
+    },
+    {
+      "destId": "100",
+      "label": "Fantas%C3%ADas%20Balc%C3%A1nicas%20e%20Islas%20Griegas.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=100&label=Fantas%C3%ADas%20Balc%C3%A1nicas%20e%20Islas%20Griegas.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20504%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20504%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20287-1024x575_6abafe7a75417.webp"
+    },
+    {
+      "destId": "100",
+      "label": "Islas%20Griegas%20y%20El%20Coraz%C3%B3n%20de%20Los%20Balcanes.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=100&label=Islas%20Griegas%20y%20El%20Coraz%C3%B3n%20de%20Los%20Balcanes.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20295%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20295%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/20504-fantasias-balcanicas-e-islas-griegas-1024x575_66db54e6a3d4a.webp"
+    },
+    {
+      "destId": "100",
+      "label": "Magia%20en%20Los%20Balcanes%20con%20Islas%20Griegas.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=100&label=Magia%20en%20Los%20Balcanes%20con%20Islas%20Griegas.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20297%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20297%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20295-1024x575_6abafbfe346bf.webp"
+    },
+    {
+      "destId": "100",
+      "label": "El%20Tri%C3%A1ngulo%20Centroam%C3%A9ricano%20%20II.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=100&label=El%20Tri%C3%A1ngulo%20Centroam%C3%A9ricano%20%20II.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D50501%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D50501%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20297-1024x575_6abaf6603bdf5.webp"
+    },
+    {
+      "destId": "13",
+      "label": "Mejores%20ofertas",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=Mejores%20ofertas&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fofertas-viaje.php%3FtxtColor%3D2b3e36%26lblTPaq%3D2b3e36%26lblTRange%3D6b7a48%26lblNumRange%3D8b9c62%26itemBack%3Dffffff%26ItemHov%3Deef2e6%26txtColorHov%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fofertas-viaje.php%3FtxtColor%3D2b3e36%26lblTPaq%3D2b3e36%26lblTRange%3D6b7a48%26lblNumRange%3D8b9c62%26itemBack%3Dffffff%26ItemHov%3Deef2e6%26txtColorHov%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/50501-el-triangulo-centroamericano-ii-1024x575_6abecf011d7cf.webp"
+    },
+    {
+      "destId": "13",
+      "label": "Promociones%20vigentes",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=Promociones%20vigentes&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FtxtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FtxtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/50501-el-triangulo-centroamericano-ii-1024x575_6abecf011d7cf.webp"
+    },
+    {
+      "destId": "1",
+      "label": "Europa",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=1&label=Europa&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D1%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D1%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/50501-el-triangulo-centroamericano-ii-1024x575_6abecf011d7cf.webp"
+    },
+    {
+      "destId": "2",
+      "label": "Medio%20Oriente",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=2&label=Medio%20Oriente&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D2%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D2%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/50501-el-triangulo-centroamericano-ii-1024x575_6abecf011d7cf.webp"
+    },
+    {
+      "destId": "3",
+      "label": "Canada",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=3&label=Canada&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D3%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D3%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/50501-el-triangulo-centroamericano-ii-1024x575_6abecf011d7cf.webp"
+    },
+    {
+      "destId": "4",
+      "label": "Asia",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=4&label=Asia&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D4%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D4%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/50501-el-triangulo-centroamericano-ii-1024x575_6abecf011d7cf.webp"
+    },
+    {
+      "destId": "5",
+      "label": "Africa",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=5&label=Africa&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D5%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D5%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/50501-el-triangulo-centroamericano-ii-1024x575_6abecf011d7cf.webp"
+    },
+    {
+      "destId": "6",
+      "label": "Pacifico",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=6&label=Pacifico&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D6%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D6%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/50501-el-triangulo-centroamericano-ii-1024x575_6abecf011d7cf.webp"
+    },
+    {
+      "destId": "7",
+      "label": "Sudamerica",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=7&label=Sudamerica&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D7%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D7%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/50501-el-triangulo-centroamericano-ii-1024x575_6abecf011d7cf.webp"
+    },
+    {
+      "destId": "8",
+      "label": "Estados%20Unidos",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=8&label=Estados%20Unidos&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D8%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D8%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/50501-el-triangulo-centroamericano-ii-1024x575_6abecf011d7cf.webp"
+    },
+    {
+      "destId": "9",
+      "label": "Centroamerica",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=9&label=Centroamerica&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D9%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D9%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/50501-el-triangulo-centroamericano-ii-1024x575_6abecf011d7cf.webp"
+    },
+    {
+      "destId": "10",
+      "label": "Cuba%20y%20Caribe",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=10&label=Cuba%20y%20Caribe&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D10%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D10%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/50501-el-triangulo-centroamericano-ii-1024x575_6abecf011d7cf.webp"
+    },
+    {
+      "destId": "11",
+      "label": "Nacionales",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=11&label=Nacionales&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D11%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D11%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/50501-el-triangulo-centroamericano-ii-1024x575_6abecf011d7cf.webp"
+    },
+    {
+      "destId": "12",
+      "label": "Eventos%20especiales",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=12&label=Eventos%20especiales&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D12%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D12%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/50501-el-triangulo-centroamericano-ii-1024x575_6abecf011d7cf.webp"
+    },
+    {
+      "destId": "13",
+      "label": "Cruceros",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=Cruceros&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D13%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fvi.php%3FDest%3D13%26txtColor%3D2b3e36%26aColor%3D6b7a48%26ahColor%3D8b9c62%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/50501-el-triangulo-centroamericano-ii-1024x575_6abecf011d7cf.webp"
+    },
+    {
+      "destId": "13",
+      "label": "Islas%20Griegas%20y%20Balcanes%20Al%20Completo.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=Islas%20Griegas%20y%20Balcanes%20Al%20Completo.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20298%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20298%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20298-1024x575_6abaf89f41f49.webp"
+    },
+    {
+      "destId": "13",
+      "label": "Turqu%C3%ADa%20con%20Islas%20Griegas%20en%20Crucero%20de%2003%20Noches.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=Turqu%C3%ADa%20con%20Islas%20Griegas%20en%20Crucero%20de%2003%20Noches.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20150%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20150%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20150-1024x575_6abb01aec5a55.webp"
+    },
+    {
+      "destId": "13",
+      "label": "Turquia%20con%20Islas%20Griegas%20en%20Crucero%20de%2004%20Noches.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=Turquia%20con%20Islas%20Griegas%20en%20Crucero%20de%2004%20Noches.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20152%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20152%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20152-1024x575_6abb018c6b71a.webp"
+    },
+    {
+      "destId": "13",
+      "label": "Estambul%2C%20Crucero%20Islas%20Griegas%20y%20Dub%C3%A1i.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=Estambul%2C%20Crucero%20Islas%20Griegas%20y%20Dub%C3%A1i.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20287%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20287%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20287-1024x575_6abafe7a75417.webp"
+    },
+    {
+      "destId": "13",
+      "label": "Fantas%C3%ADas%20Balc%C3%A1nicas%20e%20Islas%20Griegas.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=Fantas%C3%ADas%20Balc%C3%A1nicas%20e%20Islas%20Griegas.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20504%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20504%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/20504-fantasias-balcanicas-e-islas-griegas-1024x575_66db54e6a3d4a.webp"
+    },
+    {
+      "destId": "13",
+      "label": "Islas%20Griegas%20y%20El%20Coraz%C3%B3n%20de%20Los%20Balcanes.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=Islas%20Griegas%20y%20El%20Coraz%C3%B3n%20de%20Los%20Balcanes.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20295%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20295%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20295-1024x575_6abafbfe346bf.webp"
+    },
+    {
+      "destId": "13",
+      "label": "Magia%20en%20Los%20Balcanes%20con%20Islas%20Griegas.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=Magia%20en%20Los%20Balcanes%20con%20Islas%20Griegas.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20297%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20297%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20297-1024x575_6abaf6603bdf5.webp"
+    },
+    {
+      "destId": "13",
+      "label": "El%20Tri%C3%A1ngulo%20Centroam%C3%A9ricano%20%20II.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=El%20Tri%C3%A1ngulo%20Centroam%C3%A9ricano%20%20II.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D50501%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D50501%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/50501-el-triangulo-centroamericano-ii-1024x575_6abecf011d7cf.webp"
+    },
+    {
+      "destId": "13",
+      "label": "China%20Inmortal%20y%20Mongolia%2C%20Tierras%20de%20Genghis%20Khan.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=China%20Inmortal%20y%20Mongolia%2C%20Tierras%20de%20Genghis%20Khan.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D36007%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D36007%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/36007-china-inmortal-y-mongolia-tierras-de-genghis-khan-1024x575-copia_6aee5f6f0a34e.webp"
+    },
+    {
+      "destId": "13",
+      "label": "Estrellas%20Balc%C3%A1nicas%20e%20Islas%20Griegas.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=Estrellas%20Balc%C3%A1nicas%20e%20Islas%20Griegas.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20503%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20503%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20503-1024x575_6abaf91428ab3.webp"
+    },
+    {
+      "destId": "13",
+      "label": "Mega%20Tailandia%20con%20Estambul.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=Mega%20Tailandia%20con%20Estambul.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D30261%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D30261%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/30261-mega-tailandia-c-estambul-1024x575-2_6a5fb9c946cf1.webp"
+    },
+    {
+      "destId": "13",
+      "label": "Mega%20Tailandia.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=Mega%20Tailandia.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D30026%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D30026%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/30026-mega-tailandia-1024x575_6a5a5c5e67d1d.webp"
+    },
+    {
+      "destId": "13",
+      "label": "Contrastes%20de%20Asia%3A%20India%2C%20Nepal%20y%20Tailandia.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=Contrastes%20de%20Asia%3A%20India%2C%20Nepal%20y%20Tailandia.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D30281%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D30281%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/30281-contrastes-asia-india-nepal-tailandia-1024x575_6ab44e3b012c7.webp"
+    },
+    {
+      "destId": "13",
+      "label": "Maravillas%20Ex%C3%B3ticas%20India%2C%20Sri-%20Lanka%2C%20Maldivas%20By%20Exa.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=Maravillas%20Ex%C3%B3ticas%20India%2C%20Sri-%20Lanka%2C%20Maldivas%20By%20Exa.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D36006%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D36006%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/36006-maravillasexoticas-1024x575-2_6aee614330def.webp"
+    },
+    {
+      "destId": "13",
+      "label": "Odisea%20Asi%C3%A1tica%20y%20Dragones%20de%20Komodo.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=Odisea%20Asi%C3%A1tica%20y%20Dragones%20de%20Komodo.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D30284%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D30284%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/30284-odisea-asiatica-y-dragones-de-komodo-1024x575_6ab3feb507a33.webp"
+    },
+    {
+      "destId": "13",
+      "label": "Colombia%2C%20camino%20hacia%20El%20Dorado.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=Colombia%2C%20camino%20hacia%20El%20Dorado.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D52329%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D52329%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/52329-colombia-camino-hacia-el-dorado-1024x575_69c1bc2c54bbe.webp"
+    },
+    {
+      "destId": "13",
+      "label": "Herencia%20Asi%C3%A1tica%3A%20China%20y%20Tailandia.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=Herencia%20Asi%C3%A1tica%3A%20China%20y%20Tailandia.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D30237%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D30237%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/30237-herenciaasiatica-1024x575_69c591e15391e.webp"
+    },
+    {
+      "destId": "13",
+      "label": "Jap%C3%B3n%20y%20Tailandia%2C%20un%20Puente%20Cultural.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=Jap%C3%B3n%20y%20Tailandia%2C%20un%20Puente%20Cultural.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D30220%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D30220%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/30220-japon-y-tailandia-un-puente-cultural-1024x575_685492baee8aa.webp"
+    },
+    {
+      "destId": "13",
+      "label": "Gran%20Tour%20de%20Centroam%C3%A9rica.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=Gran%20Tour%20de%20Centroam%C3%A9rica.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D50555%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D50555%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/50555-gran-tour-centroamerica-1080x1920-01-68eef0f0baeab_68f6545b810d5.webp"
+    },
+    {
+      "destId": "13",
+      "label": "Vive%20la%20Magia%20del%20Per%C3%BA.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=Vive%20la%20Magia%20del%20Per%C3%BA.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D52103%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D52103%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/52103-vive-la-magia-del-peru-1024x575-3_6942e7faf3ed2.webp"
+    },
+    {
+      "destId": "13",
+      "label": "Magia%20Turca.",
+      "url": "https://agenciadeviajesjade.com/viaje.php?destId=13&label=Magia%20Turca.&url_iframe=https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20110%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "iframe": "https%3A%2F%2Fwww.megatravel.com.mx%2Ftools%2Fcircuito.php%3Fdomi%3D%26domiviaja%3D%26viaje%3D20110%26txtColor%3D2b3e36%26thBG%3D2b3e36%26thTxColor%3Dffffff%26ff%3D9",
+      "cover": "https://one.cdnmega.com/images/viajes/covers/20110-magia-turca1024x575_680bdcf17e29c.webp"
+    }
+  ]
+}

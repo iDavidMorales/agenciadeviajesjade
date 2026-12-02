@@ -1,0 +1,14 @@
+# Credenciales y configuración del servidor: nunca van al repo
+_config/
+*.sql
+*.sql.gz
+.env
+.env.*
+
+# Artefactos locales de despliegue
+.vercel/
+node_modules/
+
+# Sistema
+.DS_Store
+Thumbs.db
