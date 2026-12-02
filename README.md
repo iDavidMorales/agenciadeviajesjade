@@ -18,7 +18,7 @@ Respaldo del sitio web de **Agencia de Viajes Jade** (https://agenciadeviajesjad
 | `search_api.php` | Buscador en vivo: consulta la API de MegaTravel (`/api/search`). |
 | `pantalla.php`, `sync_travels.php` | Utilidades del servidor (pantalla / sincronización del snapshot a la BD). |
 | `negocios/jade.php` | Redirección 302 de `routicket.com/negocios/jade` a la web de Jade. |
-| `assets/paquetes-europa-2027/` | Fotos y PDFs de los 3 paquetes Europa 2027 (Europa Especial 17 días, Gran Tour con Harry Potter 19 días, Alemania 11 días). |
+| `vercel/assets/paquetes-europa-2027/` | Fotos y PDFs incluidos para los 3 paquetes Europa 2027. |
 | `entregables/`, `instrucciones/` | PDFs e imágenes de trabajo de Jade (servilleteros, instrucciones). |
 | `rtk-site.json` | Configuración del negocio (logo, WhatsApp, video slider, colores). |
 | `rtk-notes.json`, `rtk-site.webmanifest` | Notas y manifiesto PWA del sitio. |

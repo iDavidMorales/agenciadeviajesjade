@@ -14,7 +14,7 @@
   <meta name="description" content="Agencia de viajes Jade: circuitos, vuelos, paquetes nacionales e internacionales, viajes de graduacion, luna de miel y renta de autos.">
   <meta property="og:title" content="Agencia de viajes Jade">
   <meta property="og:description" content="Viajes a tu medida con JADE y Routicket. Cotiza circuitos internacionales, paquetes y servicios de viaje.">
-  <meta property="og:image" content="https://i.imgur.com/4AScgSD.png">
+  <meta property="og:image" content="/assets/locales/jade-logo.png">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://agenciadeviajesjade.com/">
   <link rel="preconnect" href="https://cdnjs.cloudflare.com">
@@ -55,7 +55,7 @@
     .nav-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
     .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;border-radius:10px;border:1px solid transparent;padding:10px 14px;font-weight:800;text-decoration:none;cursor:pointer;white-space:nowrap}
     .btn-primary{background:var(--primary);color:#fff}.btn-dark{background:var(--dark);color:#fff}.btn-soft{background:#fff;border-color:var(--line);color:var(--ink)}.btn-wa{background:var(--secondary);color:#fff}.btn-mail{background:var(--fresh);color:#fff}
-    .hero{min-height:calc(100vh - 68px);display:grid;align-items:center;background:linear-gradient(120deg,rgba(43,62,54,.20),rgba(139,156,98,.18)),url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1800&q=82') center/cover;padding:42px 18px 28px;position:relative}
+    .hero{min-height:calc(100vh - 68px);display:grid;align-items:center;background:linear-gradient(120deg,rgba(43,62,54,.20),rgba(139,156,98,.18)),url('assets/locales/hero-playa.jpg') center/cover;padding:42px 18px 28px;position:relative}
     .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.96),rgba(255,255,255,.82) 46%,rgba(255,255,255,.34))}
     .hero-inner{position:relative;max-width:1180px;margin:0 auto;width:100%;display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:26px;align-items:end}
     .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 10px;border-radius:999px;background:rgba(107,122,72,.12);color:var(--jade);font-size:12px;font-weight:900;text-transform:uppercase}
@@ -68,17 +68,6 @@
     .metric{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px}.metric strong{display:block;font-size:18px;color:var(--primary)}.metric span{display:block;font-size:11px;color:var(--muted);margin-top:3px}
     .section{padding:34px 18px}.wrap{max-width:1180px;margin:0 auto}.section-head{display:flex;justify-content:space-between;gap:16px;align-items:end;margin-bottom:18px}.section-head h2{font-size:clamp(1.8rem,4vw,3rem);line-height:1;margin:0}.section-head p{margin:8px 0 0;color:var(--muted);max-width:620px;line-height:1.55}
     .travel-slider-section{padding-top:24px;background:#fff}
-    .jade-video-section{padding:28px 0 8px;background:var(--sand)}
-    .jade-video-slider{display:grid;grid-auto-flow:column;grid-auto-columns:100%;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:2px 0 16px;scrollbar-width:thin}
-    .jade-video-section .slider-shell{position:relative}
-    .jade-video-section .slider-controls{position:absolute;z-index:3;left:8px;right:8px;top:50%;transform:translateY(-50%);display:flex;justify-content:space-between;pointer-events:none}
-    .jade-video-section .slider-controls .icon-btn{pointer-events:auto;width:42px;height:42px;border:1px solid rgba(255,255,255,.72);background:rgba(16,22,20,.72);color:#fff;box-shadow:0 8px 20px rgba(0,0,0,.24)}
-    .jade-video-card{position:relative;scroll-snap-align:center;width:100%;min-height:300px;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#101614;border:1px solid rgba(43,62,54,.22);box-shadow:0 14px 30px rgba(43,62,54,.16);display:flex;align-items:center;justify-content:center}
-    .jade-video-card video{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;background:#101614}
-    .jade-video-card:after{content:"";position:absolute;inset:auto 0 0;height:38%;pointer-events:none;background:linear-gradient(transparent,rgba(0,0,0,.72))}
-    .jade-video-caption{position:absolute;z-index:1;left:16px;right:16px;bottom:14px;display:flex;align-items:end;justify-content:space-between;gap:12px;color:#fff}
-    .jade-video-caption strong{font-size:16px;line-height:1.2;text-shadow:0 2px 10px rgba(0,0,0,.45)}
-    .jade-video-post{flex:0 0 auto;color:var(--primary);background:#fff;border-radius:9px;padding:9px 11px;font-size:12px;font-weight:900;text-decoration:none}
     .slider-shell{position:relative}
     .slider-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
     .slider-bar h2{margin:0;font-size:clamp(1.55rem,3.2vw,2.4rem);line-height:1}
@@ -128,16 +117,17 @@
     .card-body{padding:15px;display:flex;flex-direction:column;gap:10px;flex:1}.card h3{font-size:18px;line-height:1.2;margin:0}.route{color:var(--muted);font-size:13px;line-height:1.45}.meta{display:flex;gap:8px;flex-wrap:wrap}.pill{border-radius:999px;background:var(--soft);border:1px solid var(--line);padding:7px 9px;font-size:12px;font-weight:800}.price{margin-top:auto;display:flex;align-items:end;justify-content:space-between;gap:10px}.price strong{font-size:22px}.price span{color:var(--muted);font-size:12px}.card-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
     .services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.service{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px;display:grid;gap:10px}.service i{color:var(--secondary);font-size:22px}.service strong{font-size:15px}
     .footer{padding:26px 18px;background:var(--dark);color:white}.footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}.footer a{color:white;text-decoration:none}.small{font-size:12px;color:rgba(255,255,255,.68);margin-top:4px}
+    .site-feedback{padding:24px 18px 96px;background:#f1f4e9;border-top:1px solid var(--line)}.site-feedback .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px}.site-feedback-copy{display:grid;gap:5px}.site-feedback-kicker{color:var(--secondary);font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase}.site-feedback h2{margin:0;font-size:clamp(1.1rem,2.5vw,1.5rem)}.site-feedback p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}.site-feedback-link{flex:0 0 auto}
+    @media(max-width:620px){.site-feedback .wrap{align-items:flex-start;flex-direction:column}.site-feedback-link{width:100%}}
     @media(max-width:900px){.hero-inner{grid-template-columns:1fr}.quick-card{max-width:520px}.catalog-tools{grid-template-columns:1fr}.destination-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.services{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:620px){.topbar-inner{align-items:flex-start}.nav-actions .btn-soft{display:none}.hero{min-height:auto;padding-top:34px}.hero:before{background:rgba(255,255,255,.86)}.hero-actions,.card-actions{grid-template-columns:1fr;display:grid}.metrics{grid-template-columns:1fr 1fr}.travel-slider-section{padding:22px 0 26px}.travel-slider-section .slider-shell{width:100%;max-width:none}.travel-slider-section .slider-bar{padding:0 16px;align-items:flex-start;margin-bottom:12px}.travel-slider-section .slider-bar p{font-size:13px;line-height:1.4;margin:6px 0 0}.package-carousel{padding:0}.travel-slider-section .travel-slider{grid-auto-columns:100%;padding:2px 0 10px}.slide-card{width:100%;height:auto;aspect-ratio:4/3;max-height:none;border-radius:0;box-shadow:none}.slide-card img.slide-blur{filter:blur(15px) brightness(.72) saturate(.78);opacity:.5}.slide-card:after{height:92px}.package-carousel .package-arrow{width:34px;height:34px;background:rgba(255,255,255,.86);backdrop-filter:blur(8px)}.package-carousel .package-arrow.prev{left:9px}.package-carousel .package-arrow.next{right:9px}.slide-info{left:12px;right:12px;bottom:11px;gap:7px;align-items:center}.slide-open{max-width:49%;min-height:34px;padding:7px 9px;font-size:12px;line-height:1.15}.slide-copy{gap:5px}.slide-info h3{font-size:19px}.slide-pill{font-size:11px;padding:5px 8px}.section-head{display:block}.destination-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid,.services{grid-template-columns:1fr}.btn{width:100%}.nav-actions{min-width:122px}.nav-actions .btn-wa{width:auto}.nav-actions .btn-mail{display:none}h1{font-size:3rem}}
     @media(min-width:621px){.slider-bar p{color:var(--muted);margin:8px 0 0;line-height:1.45}.travel-slider-section{padding-top:30px;padding-bottom:30px;background:linear-gradient(180deg,#fff 0%,#f8f9f5 100%)}.quick-card{border-radius:16px}.card,.service{border-radius:14px}}
-    @media(max-width:620px){.jade-video-slider{grid-auto-columns:100%}.jade-video-card{min-height:0}.jade-video-caption{align-items:center}}
   </style>
 
 </head>
 <body class="preloading">
   <div class="preloader" id="jadePreloader" role="status" aria-live="polite">
-    <div class="preloader-mark"><img src="https://i.imgur.com/4AScgSD.png" alt="Agencia de viajes Jade"></div>
+    <div class="preloader-mark"><img src="assets/locales/jade-logo.png" alt="Agencia de viajes Jade"></div>
     <div class="preloader-text">
       <p class="preloader-kicker">Cargando sitio</p>
       <strong>Preparando tu viaje</strong>
@@ -150,7 +140,7 @@
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="/">
-        <div class="mark"><img src="https://i.imgur.com/4AScgSD.png" alt="Agencia de viajes Jade"></div>
+        <div class="mark"><img src="assets/locales/jade-logo.png" alt="Agencia de viajes Jade"></div>
         <div><strong>Agencia de viajes Jade</strong><span>Powered by Routicket.com</span></div>
       </a>
       <nav class="nav-actions" aria-label="Contacto">
@@ -163,30 +153,6 @@
   </header>
 
   <main>
-          <section class="section jade-video-section" aria-label="Videos destacados de Agencia Jade">
-        <div class="wrap slider-shell">
-          <div class="slider-bar">
-            <div>
-              <h2>Inspírate para viajar</h2>
-              <p>Ideas y experiencias seleccionadas por Agencia Jade.</p>
-            </div>
-          </div>
-          <div class="jade-video-slider" id="jadeVideoSlider">
-                          <article class="jade-video-card">
-                <video controls autoplay muted playsinline preload="auto" src="https://i.imgur.com/CUWsH1t.mp4"></video>
-                <div class="jade-video-caption"><strong>Inspiracion para tu proximo viaje</strong></div>
-              </article>
-                          <article class="jade-video-card">
-                <video controls autoplay muted playsinline preload="auto" src="https://i.imgur.com/r0EuSrk.mp4"></video>
-                <div class="jade-video-caption"><strong>Descubre nuevas experiencias</strong></div>
-              </article>
-                      </div>
-          <div class="slider-controls" aria-label="Controles de videos">
-            <button class="icon-btn" type="button" id="jadeVideoPrev" aria-label="Video anterior"><i class="fa-solid fa-chevron-left"></i></button>
-            <button class="icon-btn" type="button" id="jadeVideoNext" aria-label="Video siguiente"><i class="fa-solid fa-chevron-right"></i></button>
-          </div>
-        </div>
-      </section>
         <section class="section travel-slider-section" aria-label="Paquetes Europa 2027">
       <div class="wrap slider-shell">
         <div class="slider-bar">
@@ -382,7 +348,7 @@
         <div class="grid" id="travelGrid">
                                   <article class="card travel-card" data-filters="all" data-search="20298 islas griegas y balcanes al completo. el pireo, mikonos, santorini, rodas, kusadasi, patmos, yánina... grecia turquía albania macedonia del norte serbia 15 dias 1599" data-api-url="https://www.megatravel.com.mx/api/circuito?viaje=20298" data-web-url="https://www.megatravel.com.mx/viaje/islas-griegas-y-balcanes-al-completo-20298.html">
               <div class="cover">
-                                  <img src="https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20298-1024x575_6abaf89f41f49.webp" alt="Islas Griegas y Balcanes Al Completo." loading="lazy">
+                                  <img src="assets/locales/1-sigasiga-flyers-20298-1024x575_6abaf89f41f49.jpg" alt="Islas Griegas y Balcanes Al Completo." loading="lazy">
                                 <span class="tag">ID 20298</span>
               </div>
               <div class="card-body">
@@ -402,7 +368,7 @@
             </article>
                                   <article class="card travel-card" data-filters="all crucero" data-search="20150 turquía con islas griegas en crucero de 03 noches. estambul, bursa, kusadasi, patmos, el pireo, mikonos, santorini... turquía grecia 15 dias 1299" data-api-url="https://www.megatravel.com.mx/api/circuito?viaje=20150" data-web-url="https://www.megatravel.com.mx/viaje/turquia-con-islas-griegas-en-crucero-de-03-noches-20150.html">
               <div class="cover">
-                                  <img src="https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20150-1024x575_6abb01aec5a55.webp" alt="Turquía con Islas Griegas en Crucero de 03 Noches." loading="lazy">
+                                  <img src="assets/locales/1-sigasiga-flyers-20150-1024x575_6abb01aec5a55.jpg" alt="Turquía con Islas Griegas en Crucero de 03 Noches." loading="lazy">
                                 <span class="tag">ID 20150</span>
               </div>
               <div class="card-body">
@@ -422,7 +388,7 @@
             </article>
                                   <article class="card travel-card" data-filters="all crucero" data-search="20152 turquia con islas griegas en crucero de 04 noches. estambul, ankara, capadocia, pamukkale, selcuk, kusadasi, patmos... turquía grecia 15 dias 1399" data-api-url="https://www.megatravel.com.mx/api/circuito?viaje=20152" data-web-url="https://www.megatravel.com.mx/viaje/turquia-con-islas-griegas-en-crucero-de-04-noches-20152.html">
               <div class="cover">
-                                  <img src="https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20152-1024x575_6abb018c6b71a.webp" alt="Turquia con Islas Griegas en Crucero de 04 Noches." loading="lazy">
+                                  <img src="assets/locales/1-sigasiga-flyers-20152-1024x575_6abb018c6b71a.jpg" alt="Turquia con Islas Griegas en Crucero de 04 Noches." loading="lazy">
                                 <span class="tag">ID 20152</span>
               </div>
               <div class="card-body">
@@ -442,7 +408,7 @@
             </article>
                                   <article class="card travel-card" data-filters="all crucero" data-search="20287 estambul, crucero islas griegas y dubái. estambul, bursa, kusadasi, patmos, el pireo, mikonos, santorini... turquía grecia emiratos Árabes unidos 17 dias 1499" data-api-url="https://www.megatravel.com.mx/api/circuito?viaje=20287" data-web-url="https://www.megatravel.com.mx/viaje/estambul-crucero-islas-griegas-y-dubai-20287.html">
               <div class="cover">
-                                  <img src="https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20287-1024x575_6abafe7a75417.webp" alt="Estambul, Crucero Islas Griegas y Dubái." loading="lazy">
+                                  <img src="assets/locales/1-sigasiga-flyers-20287-1024x575_6abafe7a75417.jpg" alt="Estambul, Crucero Islas Griegas y Dubái." loading="lazy">
                                 <span class="tag">ID 20287</span>
               </div>
               <div class="card-body">
@@ -462,7 +428,7 @@
             </article>
                                   <article class="card travel-card" data-filters="all" data-search="20504 fantasías balcánicas e islas griegas. el pireo, mikonos, santorini, kusadasi, patmos, tesalónica, skopje... grecia turquía macedonia del norte bulgaria rumania 15 dias 1499" data-api-url="https://www.megatravel.com.mx/api/circuito?viaje=20504" data-web-url="https://www.megatravel.com.mx/viaje/fantasias-balcanicas-e-islas-griegas-20504.html">
               <div class="cover">
-                                  <img src="https://one.cdnmega.com/images/viajes/covers/20504-fantasias-balcanicas-e-islas-griegas-1024x575_66db54e6a3d4a.webp" alt="Fantasías Balcánicas e Islas Griegas." loading="lazy">
+                                  <img src="assets/locales/20504-fantasias-balcanicas-e-islas-griegas-1024x575_66db54e6a3d4a.jpg" alt="Fantasías Balcánicas e Islas Griegas." loading="lazy">
                                 <span class="tag">ID 20504</span>
               </div>
               <div class="card-body">
@@ -482,7 +448,7 @@
             </article>
                                   <article class="card travel-card" data-filters="all" data-search="20295 islas griegas y el corazón de los balcanes. el pireo, mikonos, santorini, kusadasi, patmos, yánina, tirana... grecia turquía albania macedonia del norte serbia 15 dias 1599" data-api-url="https://www.megatravel.com.mx/api/circuito?viaje=20295" data-web-url="https://www.megatravel.com.mx/viaje/islas-griegas-y-el-corazon-de-los-balcanes-20295.html">
               <div class="cover">
-                                  <img src="https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20295-1024x575_6abafbfe346bf.webp" alt="Islas Griegas y El Corazón de Los Balcanes." loading="lazy">
+                                  <img src="assets/locales/1-sigasiga-flyers-20295-1024x575_6abafbfe346bf.jpg" alt="Islas Griegas y El Corazón de Los Balcanes." loading="lazy">
                                 <span class="tag">ID 20295</span>
               </div>
               <div class="card-body">
@@ -502,7 +468,7 @@
             </article>
                                   <article class="card travel-card" data-filters="all" data-search="20297 magia en los balcanes con islas griegas. bucarest, sofia, skopje, tesalónica, el pireo, mikonos, santorini... rumania bulgaria macedonia del norte grecia turquía 15 dias 1599" data-api-url="https://www.megatravel.com.mx/api/circuito?viaje=20297" data-web-url="https://www.megatravel.com.mx/viaje/magia-en-los-balcanes-con-islas-griegas-20297.html">
               <div class="cover">
-                                  <img src="https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20297-1024x575_6abaf6603bdf5.webp" alt="Magia en Los Balcanes con Islas Griegas." loading="lazy">
+                                  <img src="assets/locales/1-sigasiga-flyers-20297-1024x575_6abaf6603bdf5.jpg" alt="Magia en Los Balcanes con Islas Griegas." loading="lazy">
                                 <span class="tag">ID 20297</span>
               </div>
               <div class="card-body">
@@ -522,7 +488,7 @@
             </article>
                                   <article class="card travel-card" data-filters="all" data-search="50501 el triángulo centroaméricano  ii. san salvador, copán, antigua guatemala, panajachel, guatemala, santa ana el salvador honduras guatemala 8 dias 799" data-api-url="https://www.megatravel.com.mx/api/circuito?viaje=50501" data-web-url="https://www.megatravel.com.mx/viaje/el-triangulo-centroamericano-ii-50501.html">
               <div class="cover">
-                                  <img src="https://one.cdnmega.com/images/viajes/covers/50501-el-triangulo-centroamericano-ii-1024x575_6abecf011d7cf.webp" alt="El Triángulo Centroaméricano  II." loading="lazy">
+                                  <img src="assets/locales/50501-el-triangulo-centroamericano-ii-1024x575_6abecf011d7cf.jpg" alt="El Triángulo Centroaméricano  II." loading="lazy">
                                 <span class="tag">ID 50501</span>
               </div>
               <div class="card-body">
@@ -542,7 +508,7 @@
             </article>
                                   <article class="card travel-card" data-filters="all" data-search="36007 china inmortal y mongolia, tierras de genghis khan. shanghai, xi&#039;an, beijing, ulán bator china mongolia 15 dias 2999" data-api-url="https://www.megatravel.com.mx/api/circuito?viaje=36007" data-web-url="https://www.megatravel.com.mx/viaje/china-inmortal-y-mongolia-tierras-de-genghis-khan-36007.html">
               <div class="cover">
-                                  <img src="https://one.cdnmega.com/images/viajes/covers/36007-china-inmortal-y-mongolia-tierras-de-genghis-khan-1024x575-copia_6aee5f6f0a34e.webp" alt="China Inmortal y Mongolia, Tierras de Genghis Khan." loading="lazy">
+                                  <img src="assets/locales/36007-china-inmortal-y-mongolia-tierras-de-genghis-khan-1024x575-copia_6aee5f6f0a34e.jpg" alt="China Inmortal y Mongolia, Tierras de Genghis Khan." loading="lazy">
                                 <span class="tag">ID 36007</span>
               </div>
               <div class="card-body">
@@ -562,7 +528,7 @@
             </article>
                                   <article class="card travel-card" data-filters="all" data-search="20503 estrellas balcánicas e islas griegas. bucarest, sofia, skopje, tesalónica, el pireo, mikonos, santorini... rumania bulgaria macedonia del norte grecia turquía 15 dias 1599" data-api-url="https://www.megatravel.com.mx/api/circuito?viaje=20503" data-web-url="https://www.megatravel.com.mx/viaje/estrellas-balcanicas-e-islas-griegas-20503.html">
               <div class="cover">
-                                  <img src="https://one.cdnmega.com/images/viajes/covers/1-sigasiga-flyers-20503-1024x575_6abaf91428ab3.webp" alt="Estrellas Balcánicas e Islas Griegas." loading="lazy">
+                                  <img src="assets/locales/1-sigasiga-flyers-20503-1024x575_6abaf91428ab3.jpg" alt="Estrellas Balcánicas e Islas Griegas." loading="lazy">
                                 <span class="tag">ID 20503</span>
               </div>
               <div class="card-body">
@@ -582,7 +548,7 @@
             </article>
                                   <article class="card travel-card" data-filters="all" data-search="30261 mega tailandia con estambul. chiang mai, estambul, bangkok, ayutthaya, lopburi, phitsanuloke, sukhothai... turquía tailandia 13 dias 999" data-api-url="https://www.megatravel.com.mx/api/circuito?viaje=30261" data-web-url="https://www.megatravel.com.mx/viaje/mega-tailandia-con-estambul-30261.html">
               <div class="cover">
-                                  <img src="https://one.cdnmega.com/images/viajes/covers/30261-mega-tailandia-c-estambul-1024x575-2_6a5fb9c946cf1.webp" alt="Mega Tailandia con Estambul." loading="lazy">
+                                  <img src="assets/locales/30261-mega-tailandia-c-estambul-1024x575-2_6a5fb9c946cf1.jpg" alt="Mega Tailandia con Estambul." loading="lazy">
                                 <span class="tag">ID 30261</span>
               </div>
               <div class="card-body">
@@ -602,7 +568,7 @@
             </article>
                                   <article class="card travel-card" data-filters="all short" data-search="30026 mega tailandia. bangkok, ayutthaya, lopburi, phitsanuloke, sukhothai, chiang rai, chiang mai tailandia 11 dias 999" data-api-url="https://www.megatravel.com.mx/api/circuito?viaje=30026" data-web-url="https://www.megatravel.com.mx/viaje/mega-tailandia-30026.html">
               <div class="cover">
-                                  <img src="https://one.cdnmega.com/images/viajes/covers/30026-mega-tailandia-1024x575_6a5a5c5e67d1d.webp" alt="Mega Tailandia." loading="lazy">
+                                  <img src="assets/locales/30026-mega-tailandia-1024x575_6a5a5c5e67d1d.jpg" alt="Mega Tailandia." loading="lazy">
                                 <span class="tag">ID 30026</span>
               </div>
               <div class="card-body">
@@ -622,7 +588,7 @@
             </article>
                                   <article class="card travel-card" data-filters="all asia" data-search="30281 contrastes de asia: india, nepal y tailandia. nueva delhi, jaipur, amber, agra, katmandu, bangkok, ayutthaya... india nepal tailandia 19 dias 2399" data-api-url="https://www.megatravel.com.mx/api/circuito?viaje=30281" data-web-url="https://www.megatravel.com.mx/viaje/contrastes-de-asia-india-nepal-y-tailandia-30281.html">
               <div class="cover">
-                                  <img src="https://one.cdnmega.com/images/viajes/covers/30281-contrastes-asia-india-nepal-tailandia-1024x575_6ab44e3b012c7.webp" alt="Contrastes de Asia: India, Nepal y Tailandia." loading="lazy">
+                                  <img src="assets/locales/30281-contrastes-asia-india-nepal-tailandia-1024x575_6ab44e3b012c7.jpg" alt="Contrastes de Asia: India, Nepal y Tailandia." loading="lazy">
                                 <span class="tag">ID 30281</span>
               </div>
               <div class="card-body">
@@ -642,7 +608,7 @@
             </article>
                                   <article class="card travel-card" data-filters="all" data-search="36006 maravillas exóticas india, sri- lanka, maldivas by exa. nueva delhi, jaipur, amber, agra, delhi, colombo, habarana... india sri lanka maldivas 18 dias 3299" data-api-url="https://www.megatravel.com.mx/api/circuito?viaje=36006" data-web-url="https://www.megatravel.com.mx/viaje/maravillas-exoticas-india-sri-lanka-maldivas-by-exa-36006.html">
               <div class="cover">
-                                  <img src="https://one.cdnmega.com/images/viajes/covers/36006-maravillasexoticas-1024x575-2_6aee614330def.webp" alt="Maravillas Exóticas India, Sri- Lanka, Maldivas By Exa." loading="lazy">
+                                  <img src="assets/locales/36006-maravillasexoticas-1024x575-2_6aee614330def.jpg" alt="Maravillas Exóticas India, Sri- Lanka, Maldivas By Exa." loading="lazy">
                                 <span class="tag">ID 36006</span>
               </div>
               <div class="card-body">
@@ -662,7 +628,7 @@
             </article>
                                   <article class="card travel-card" data-filters="all" data-search="30284 odisea asiática y dragones de komodo. bangkok, bali, labuan bajo, isla komodo, singapur tailandia singapur indonesia 18 dias 1999" data-api-url="https://www.megatravel.com.mx/api/circuito?viaje=30284" data-web-url="https://www.megatravel.com.mx/viaje/odisea-asiatica-y-dragones-de-komodo-30284.html">
               <div class="cover">
-                                  <img src="https://one.cdnmega.com/images/viajes/covers/30284-odisea-asiatica-y-dragones-de-komodo-1024x575_6ab3feb507a33.webp" alt="Odisea Asiática y Dragones de Komodo." loading="lazy">
+                                  <img src="assets/locales/30284-odisea-asiatica-y-dragones-de-komodo-1024x575_6ab3feb507a33.jpg" alt="Odisea Asiática y Dragones de Komodo." loading="lazy">
                                 <span class="tag">ID 30284</span>
               </div>
               <div class="card-body">
@@ -682,7 +648,7 @@
             </article>
                                   <article class="card travel-card" data-filters="all short" data-search="52329 colombia, camino hacia el dorado. medellín, eje cafetero, cartagena, bogotá colombia 10 dias 999" data-api-url="https://www.megatravel.com.mx/api/circuito?viaje=52329" data-web-url="https://www.megatravel.com.mx/viaje/colombia-camino-hacia-el-dorado-52329.html">
               <div class="cover">
-                                  <img src="https://one.cdnmega.com/images/viajes/covers/52329-colombia-camino-hacia-el-dorado-1024x575_69c1bc2c54bbe.webp" alt="Colombia, camino hacia El Dorado." loading="lazy">
+                                  <img src="assets/locales/52329-colombia-camino-hacia-el-dorado-1024x575_69c1bc2c54bbe.jpg" alt="Colombia, camino hacia El Dorado." loading="lazy">
                                 <span class="tag">ID 52329</span>
               </div>
               <div class="card-body">
@@ -702,7 +668,7 @@
             </article>
                                   <article class="card travel-card" data-filters="all" data-search="30237 herencia asiática: china y tailandia. beijing, xi&#039;an, bangkok, chiang rai, chiang mai, sukhothai, phitsanuloke... china tailandia 17 dias 2299" data-api-url="https://www.megatravel.com.mx/api/circuito?viaje=30237" data-web-url="https://www.megatravel.com.mx/viaje/herencia-asiatica-china-y-tailandia-30237.html">
               <div class="cover">
-                                  <img src="https://one.cdnmega.com/images/viajes/covers/30237-herenciaasiatica-1024x575_69c591e15391e.webp" alt="Herencia Asiática: China y Tailandia." loading="lazy">
+                                  <img src="assets/locales/30237-herenciaasiatica-1024x575_69c591e15391e.jpg" alt="Herencia Asiática: China y Tailandia." loading="lazy">
                                 <span class="tag">ID 30237</span>
               </div>
               <div class="card-body">
@@ -722,7 +688,7 @@
             </article>
                                   <article class="card travel-card" data-filters="all japon" data-search="30220 japón y tailandia, un puente cultural. tokio, kyoto, osaka, bangkok, ayutthaya, lopburi, phitsanuloke... japon tailandia 16 dias 2599" data-api-url="https://www.megatravel.com.mx/api/circuito?viaje=30220" data-web-url="https://www.megatravel.com.mx/viaje/japon-y-tailandia-un-puente-cultural-30220.html">
               <div class="cover">
-                                  <img src="https://one.cdnmega.com/images/viajes/covers/30220-japon-y-tailandia-un-puente-cultural-1024x575_685492baee8aa.webp" alt="Japón y Tailandia, un Puente Cultural." loading="lazy">
+                                  <img src="assets/locales/30220-japon-y-tailandia-un-puente-cultural-1024x575_685492baee8aa.jpg" alt="Japón y Tailandia, un Puente Cultural." loading="lazy">
                                 <span class="tag">ID 30220</span>
               </div>
               <div class="card-body">
@@ -742,7 +708,7 @@
             </article>
                                   <article class="card travel-card" data-filters="all" data-search="50555 gran tour de centroamérica. san salvador, copán, santa ana, guatemala, panajachel, antigua guatemala, panamá... el salvador honduras guatemala panamá costa rica 15 dias 1599" data-api-url="https://www.megatravel.com.mx/api/circuito?viaje=50555" data-web-url="https://www.megatravel.com.mx/viaje/gran-tour-de-centroamerica-50555.html">
               <div class="cover">
-                                  <img src="https://one.cdnmega.com/images/viajes/covers/50555-gran-tour-centroamerica-1080x1920-01-68eef0f0baeab_68f6545b810d5.webp" alt="Gran Tour de Centroamérica." loading="lazy">
+                                  <img src="assets/locales/50555-gran-tour-centroamerica-1080x1920-01-68eef0f0baeab_68f6545b810d5.webp" alt="Gran Tour de Centroamérica." loading="lazy">
                                 <span class="tag">ID 50555</span>
               </div>
               <div class="card-body">
@@ -762,7 +728,7 @@
             </article>
                                   <article class="card travel-card" data-filters="all" data-search="52103 vive la magia del perú. lima, cusco, koricancha, valle sagrado de los incas, pisac, maras, moray... perú 9 dias 999" data-api-url="https://www.megatravel.com.mx/api/circuito?viaje=52103" data-web-url="https://www.megatravel.com.mx/viaje/vive-la-magia-del-peru-52103.html">
               <div class="cover">
-                                  <img src="https://one.cdnmega.com/images/viajes/covers/52103-vive-la-magia-del-peru-1024x575-3_6942e7faf3ed2.webp" alt="Vive la Magia del Perú." loading="lazy">
+                                  <img src="assets/locales/52103-vive-la-magia-del-peru-1024x575-3_6942e7faf3ed2.jpg" alt="Vive la Magia del Perú." loading="lazy">
                                 <span class="tag">ID 52103</span>
               </div>
               <div class="card-body">
@@ -782,7 +748,7 @@
             </article>
                                   <article class="card travel-card" data-filters="all" data-search="20110 magia turca. estambul, ankara, capadocia, pamukkale, selcuk, kusadasi, bursa turquía 13 dias 699" data-api-url="https://www.megatravel.com.mx/api/circuito?viaje=20110" data-web-url="https://www.megatravel.com.mx/viaje/magia-turca-20110.html">
               <div class="cover">
-                                  <img src="https://one.cdnmega.com/images/viajes/covers/20110-magia-turca1024x575_680bdcf17e29c.webp" alt="Magia Turca." loading="lazy">
+                                  <img src="assets/locales/20110-magia-turca1024x575_680bdcf17e29c.jpg" alt="Magia Turca." loading="lazy">
                                 <span class="tag">ID 20110</span>
               </div>
               <div class="card-body">
@@ -837,6 +803,17 @@
       </div>
     </div>
   </footer>
+
+  <section class="site-feedback" aria-label="Help Center y comentarios de la página">
+    <div class="wrap">
+      <div class="site-feedback-copy">
+        <span class="site-feedback-kicker">Help Center</span>
+        <h2>¿Tienes comentarios sobre esta página?</h2>
+        <p>Cuéntanos qué podemos corregir o mejorar en el sitio de Agencia Jade.</p>
+      </div>
+      <a class="btn btn-primary site-feedback-link" href="https://rtk-help-center.vercel.app/p/agencia-de-viajes-jade?project=agencia-de-viajes-jade&amp;fix_url=https%3A%2F%2Fagenciadeviajesjade.com%2F&amp;fix_title=Agencia%20de%20Viajes%20Jade" target="_blank" rel="noopener noreferrer" aria-label="Enviar comentarios de la página de Agencia Jade en el Help Center">Enviar comentario <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+    </div>
+  </section>
 
   <script>
     const preloader = document.getElementById('jadePreloader');
@@ -937,7 +914,7 @@
               </div>
               <div class="card-actions">
                 <a class="btn btn-soft" href="${escapeHtml(detailRoute)}" target="_blank" rel="noopener">Detalles</a>
-                <a class="btn btn-wa" href="https://wa.me/<?= JADE_PHONE_WA ?>?text=${encodeURIComponent(quote)}" target="_blank" rel="noopener">Cotizar</a>
+                <a class="btn btn-wa" href="https://wa.me/529986180380?text=${encodeURIComponent(quote)}" target="_blank" rel="noopener">Cotizar</a>
               </div>
             </div>
           </article>
@@ -1057,32 +1034,6 @@
     }, { passive: true });
     updatePackageControls();
 
-    const jadeVideoSlider = document.getElementById('jadeVideoSlider');
-    const jadeVideoPrev = document.getElementById('jadeVideoPrev');
-    const jadeVideoNext = document.getElementById('jadeVideoNext');
-    const jadeVideos = jadeVideoSlider ? Array.from(jadeVideoSlider.querySelectorAll('video')) : [];
-    function playJadeVideoAt(index) {
-      if (!jadeVideoSlider || !jadeVideos.length) return;
-      const nextIndex = (index + jadeVideos.length) % jadeVideos.length;
-      const nextVideo = jadeVideos[nextIndex];
-      jadeVideos.forEach((video) => { if (video !== nextVideo) video.pause(); });
-      jadeVideoSlider.scrollTo({ left: nextVideo.parentElement.offsetLeft, behavior: 'smooth' });
-      window.setTimeout(() => { nextVideo.play().catch(() => {}); }, 260);
-    }
-    function moveJadeVideo(direction) {
-      if (!jadeVideoSlider) return;
-      jadeVideoSlider.scrollBy({ left: jadeVideoSlider.clientWidth * direction, behavior: 'smooth' });
-    }
-    jadeVideoPrev?.addEventListener('click', () => moveJadeVideo(-1));
-    jadeVideoNext?.addEventListener('click', () => moveJadeVideo(1));
-    jadeVideoSlider?.querySelectorAll('video').forEach((video, index) => {
-      video.addEventListener('play', () => {
-        jadeVideoSlider.querySelectorAll('video').forEach((other) => { if (other !== video) other.pause(); });
-      });
-      video.addEventListener('ended', () => {
-        playJadeVideoAt(index + 1);
-      });
-    });
   </script>
 <style id="rtk-template-whatsapp-css">.rtk-template-whatsapp{font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;z-index:var(--rtk-wa-z)}.rtk-template-whatsapp *{box-sizing:border-box}.rtk-template-whatsapp-floating{position:fixed;bottom:18px;z-index:var(--rtk-wa-z)}.rtk-template-whatsapp-right{right:18px}.rtk-template-whatsapp-left{left:18px}.rtk-template-whatsapp-header,.rtk-template-whatsapp-footer,.rtk-template-whatsapp-inline,.rtk-template-whatsapp-nav{position:relative;display:inline-flex;align-items:center}.rtk-template-whatsapp-link{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 14px 0 7px;border-radius:999px;background:var(--rtk-wa-bg);color:var(--rtk-wa-text);font-size:.86rem;font-weight:950;text-decoration:none;box-shadow:0 14px 34px rgba(18,140,87,.26);border:1px solid rgba(255,255,255,.24);transition:transform .15s ease,box-shadow .15s ease}.rtk-template-whatsapp-link:hover{transform:translateY(-1px);box-shadow:0 18px 42px rgba(18,140,87,.32)}.rtk-template-whatsapp-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:999px;background:rgba(255,255,255,.18);font-size:.68rem;letter-spacing:.02em}.rtk-template-whatsapp-nav .rtk-template-whatsapp-link{min-height:36px;padding:0 9px;border-radius:8px;box-shadow:none}.rtk-template-whatsapp-nav .rtk-template-whatsapp-label{display:none}@media(max-width:680px){.rtk-template-whatsapp-floating{bottom:14px}.rtk-template-whatsapp-right{right:14px}.rtk-template-whatsapp-left{left:14px}.rtk-template-whatsapp-floating .rtk-template-whatsapp-link{min-height:50px;padding:0 10px}.rtk-template-whatsapp-floating .rtk-template-whatsapp-label{display:none}.rtk-template-whatsapp-floating .rtk-template-whatsapp-mark{width:38px;height:38px}}</style><section class="rtk-template-whatsapp rtk-template-whatsapp-floating rtk-template-whatsapp-right" style="--rtk-wa-bg:#25D366;--rtk-wa-text:#FFFFFF;--rtk-wa-z:9997;" data-rtk-float><a class="rtk-template-whatsapp-link" href="https://wa.me/529986180380?text=Hola%2C%20quiero%20informacion%20de%20Jade" target="_blank" rel="noopener noreferrer" aria-label="Pedir por WhatsApp"><span class="rtk-template-whatsapp-mark" aria-hidden="true">WA</span><span class="rtk-template-whatsapp-label">Pedir por WhatsApp</span></a></section></body>
 </html>

@@ -12,11 +12,12 @@ Versión desplegable del sitio https://agenciadeviajesjade.com, sin PHP ni MySQL
 ## Qué carga (igual que en vivo)
 
 - **Catálogo completo: los 21 viajes** con precio desde, impuestos, días, ciudades y países, portadas, botón Detalles y botón Cotizar por WhatsApp. Fuente: `data/viajes.json` (snapshot de la API pública de MegaTravel `https://www.megatravel.com.mx/api/travels?Dest=ofertas`, generada 2026-12-02 14:08:40 y verificada en vivo el 2 dic 2026 16:24).
-- **Europa 2027:** los 3 paquetes con sus fotos y PDFs, con carrusel y puntos. Fecha de Alemania: **01 agosto 2027** (cambio del servidor del 2 dic 2026).
+- **Europa 2027:** los 3 paquetes con fotos y PDFs locales, en un carrusel con flechas y puntos. Fecha de Alemania: **01 agosto 2027** (cambio del servidor del 2 dic 2026).
 - **Buscador y filtros:** la búsqueda de texto y los filtros por chips funcionan sobre los datos locales (`data/viajes.json`). La búsqueda personalizada que en vivo consulta `/search_api.php` (API de MegaTravel en vivo) aquí busca dentro de los 21 viajes del snapshot y lo dice así en el mensaje de estado ("Búsqueda en catálogo local").
 - **Detalle de viaje (`viaje.html`):** replica la mecánica de `viaje.php` + `jade.php` del servidor: abre el itinerario de MegaTravel dentro de un marco (`iframe`), con el título del viaje, botón Cotizar por WhatsApp y enlace directo a MegaTravel. Los botones Detalles de las tarjetas enlazan a `viaje.html?destId=...&label=...&url_iframe=...`, igual que en vivo.
-- **Video slider:** los 2 videos de Imgur del sitio en vivo, con el mismo reproductor.
-- **Catálogos oficiales:** la parrilla de 14 destinos enlaza a las herramientas de MegaTravel (megatravel.com.mx), igual que en vivo.
+- El slider de videos se retiró por solicitud; queda el carrusel de paquetes Europa 2027.
+- **Catálogos oficiales:** la parrilla de 14 destinos enlaza a las herramientas de MegaTravel (megatravel.com.mx), igual que en vivo. Las 21 portadas, el logo y la foto de portada están guardados en `assets/locales/` para evitar imágenes rotas por dependencias externas.
+- **Comentarios del sitio:** al final de la página hay un acceso al Help Center de Routicket para enviar comentarios de Agencia Jade; requiere iniciar sesión en Routicket.
 - **WhatsApp flotante** y pie de página con teléfono 998 618 0380 y correo agenciadeviajesjade@gmail.com.
 
 ## Datos
@@ -38,7 +39,8 @@ Versión desplegable del sitio https://agenciadeviajesjade.com, sin PHP ni MySQL
 | `index.html` | Página principal (generada desde el render del 27 nov 2026 + CSS y JS del `index.php` del servidor del 2 dic 2026). |
 | `viaje.html` | Detalle de viaje (marco de MegaTravel). |
 | `data/viajes.json` | Snapshot del catálogo (21 viajes) + paquetes + destinos + config. |
-| `assets/paquetes-europa-2027/` | Fotos y PDFs de Europa 2027. |
+| `assets/paquetes-europa-2027/` | Fotos y PDFs locales de Europa 2027. |
+| `assets/locales/` | Logo, portada y 21 imágenes locales del catálogo. |
 | `favicon.png`, `icon-192.png`, `icon-512.png`, `apple-touch-icon*.png` | Iconos del sitio. |
 | `rtk-site.json`, `rtk-site.webmanifest` | Configuración y manifiesto PWA. |
 | `vercel.json` | Config mínima (cleanUrls). |
