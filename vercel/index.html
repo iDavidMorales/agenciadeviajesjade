@@ -55,17 +55,44 @@
     .nav-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
     .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;border-radius:10px;border:1px solid transparent;padding:10px 14px;font-weight:800;text-decoration:none;cursor:pointer;white-space:nowrap}
     .btn-primary{background:var(--primary);color:#fff}.btn-dark{background:var(--dark);color:#fff}.btn-soft{background:#fff;border-color:var(--line);color:var(--ink)}.btn-wa{background:var(--secondary);color:#fff}.btn-mail{background:var(--fresh);color:#fff}
-    .hero{min-height:calc(100vh - 68px);display:grid;align-items:center;background:linear-gradient(120deg,rgba(43,62,54,.20),rgba(139,156,98,.18)),url('assets/locales/hero-playa.jpg') center/cover;padding:42px 18px 28px;position:relative}
-    .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.96),rgba(255,255,255,.82) 46%,rgba(255,255,255,.34))}
-    .hero-inner{position:relative;max-width:1180px;margin:0 auto;width:100%;display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:26px;align-items:end}
-    .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 10px;border-radius:999px;background:rgba(107,122,72,.12);color:var(--jade);font-size:12px;font-weight:900;text-transform:uppercase}
-    h1{font-size:clamp(2.4rem,7vw,5.5rem);line-height:.92;margin:14px 0 14px;letter-spacing:0;font-weight:950;max-width:850px}
-    .hero-copy{font-size:clamp(1rem,2.2vw,1.3rem);line-height:1.55;max-width:680px;color:#334246;margin:0 0 20px}
-    .hero-actions{display:flex;gap:10px;flex-wrap:wrap}
-    .quick-card{background:rgba(255,255,255,.94);border:1px solid rgba(107,122,72,.28);border-radius:8px;padding:18px;display:grid;gap:12px;box-shadow:0 18px 44px rgba(43,62,54,.14)}
-    .quick-card h2{font-size:20px;margin:0}.quick-card p{margin:0;color:var(--muted);line-height:1.45}
-    .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-    .metric{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px}.metric strong{display:block;font-size:18px;color:var(--primary)}.metric span{display:block;font-size:11px;color:var(--muted);margin-top:3px}
+    /* Héroe nuevo (dic 2026, a pedido de Elia): degradado verde azulado estilo
+       AutoTravel, titular + buscador + chips a la izquierda y carrusel de
+       salidas especiales a la derecha. Adaptado a la paleta JADE. */
+    .hero{position:relative;overflow:hidden;background:linear-gradient(118deg,#0a5c51 0%,#0e7a67 46%,#15907a 72%,#2b3e36 100%);padding:56px 18px 48px;color:#fff}
+    .hero:after{content:"";position:absolute;inset:0;background:radial-gradient(640px 340px at 88% -10%,rgba(255,255,255,.16),transparent 60%),radial-gradient(520px 300px at -8% 108%,rgba(255,255,255,.10),transparent 60%);pointer-events:none}
+    .hero-inner{position:relative;z-index:1;max-width:1180px;margin:0 auto;width:100%;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:34px;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#eafff6;font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:.06em}
+    .hero h1{font-size:clamp(2.3rem,5.4vw,3.9rem);line-height:1.04;margin:16px 0 14px;letter-spacing:-.01em;font-weight:950;max-width:640px;color:#fff}
+    .hero-copy{font-size:clamp(1rem,1.6vw,1.15rem);line-height:1.6;max-width:560px;color:rgba(255,255,255,.88);margin:0 0 22px}
+    .hero-search{display:flex;gap:8px;background:#fff;border-radius:14px;padding:8px;box-shadow:0 18px 40px rgba(0,0,0,.22);max-width:620px}
+    .hero-search .searchbox{flex:1;min-width:0}
+    .hero-search .searchbox i{color:var(--secondary)}
+    .hero-search input{min-height:46px;border:0;border-radius:10px}
+    .hero-search .btn-search{flex:0 0 auto;min-height:46px;border:0;border-radius:10px;background:#16a34a;color:#fff;font:inherit;font-weight:800;padding:0 22px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+    .hero-search .btn-search:hover{background:#15803d}
+    .hero-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+    .hero-chips .chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.34);color:#fff}
+    .hero-chips .chip:hover{background:rgba(255,255,255,.22)}
+    .hero-chips .chip.active{background:#fff;color:var(--primary);border-color:#fff}
+    .hero-note{margin:14px 0 0;font-size:13px;color:rgba(255,255,255,.75)}
+    .hero-note a{color:#fff;font-weight:800}
+    .hero-carousel{min-width:0}
+    .hero-carousel-label{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 2px 10px;color:#fff}
+    .hero-carousel-label strong{font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+    .hero-carousel-label span{font-size:12px;color:rgba(255,255,255,.75)}
+    .hero-carousel .package-carousel{padding:0}
+    .hero-carousel .travel-slider{grid-auto-columns:100%;gap:0;padding:2px 0 8px;scroll-padding-inline:0;overscroll-behavior-x:contain;scrollbar-width:none}
+    .hero-carousel .travel-slider::-webkit-scrollbar{display:none}
+    .hero-carousel .slide-card{aspect-ratio:4/3;max-height:480px;border-radius:20px;box-shadow:0 24px 50px rgba(0,0,0,.28)}
+    .hero-carousel .package-arrow{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.94);border-color:rgba(43,62,54,.18)}
+    .hero-carousel .package-arrow.prev{left:12px}
+    .hero-carousel .package-arrow.next{right:12px}
+    .hero-carousel .package-dots{padding-top:8px}
+    .hero-carousel .package-dot{background:rgba(255,255,255,.45)}
+    .hero-carousel .package-dot[aria-current="true"]{background:#fff}
+    /* Widget PriceRes: va pegado debajo del héroe; el código del widget se
+       pega tal cual lo mandó Elia. Solo se le da fondo y respiración. */
+    .onlyBooker_section{padding:26px 18px 12px;background:#fff}
     .section{padding:34px 18px}.wrap{max-width:1180px;margin:0 auto}.section-head{display:flex;justify-content:space-between;gap:16px;align-items:end;margin-bottom:18px}.section-head h2{font-size:clamp(1.8rem,4vw,3rem);line-height:1;margin:0}.section-head p{margin:8px 0 0;color:var(--muted);max-width:620px;line-height:1.55}
     .travel-slider-section{padding-top:24px;background:#fff}
     .slider-shell{position:relative}
@@ -119,9 +146,9 @@
     .footer{padding:26px 18px;background:var(--dark);color:white}.footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}.footer a{color:white;text-decoration:none}.small{font-size:12px;color:rgba(255,255,255,.68);margin-top:4px}
     .site-feedback{padding:24px 18px 96px;background:#f1f4e9;border-top:1px solid var(--line)}.site-feedback .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px}.site-feedback-copy{display:grid;gap:5px}.site-feedback-kicker{color:var(--secondary);font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase}.site-feedback h2{margin:0;font-size:clamp(1.1rem,2.5vw,1.5rem)}.site-feedback p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}.site-feedback-link{flex:0 0 auto}
     @media(max-width:620px){.site-feedback .wrap{align-items:flex-start;flex-direction:column}.site-feedback-link{width:100%}}
-    @media(max-width:900px){.hero-inner{grid-template-columns:1fr}.quick-card{max-width:520px}.catalog-tools{grid-template-columns:1fr}.destination-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.services{grid-template-columns:repeat(2,minmax(0,1fr))}}
-    @media(max-width:620px){.topbar-inner{align-items:flex-start}.nav-actions .btn-soft{display:none}.hero{min-height:auto;padding-top:34px}.hero:before{background:rgba(255,255,255,.86)}.hero-actions,.card-actions{grid-template-columns:1fr;display:grid}.metrics{grid-template-columns:1fr 1fr}.travel-slider-section{padding:22px 0 26px}.travel-slider-section .slider-shell{width:100%;max-width:none}.travel-slider-section .slider-bar{padding:0 16px;align-items:flex-start;margin-bottom:12px}.travel-slider-section .slider-bar p{font-size:13px;line-height:1.4;margin:6px 0 0}.package-carousel{padding:0}.travel-slider-section .travel-slider{grid-auto-columns:100%;padding:2px 0 10px}.slide-card{width:100%;height:auto;aspect-ratio:4/3;max-height:none;border-radius:0;box-shadow:none}.slide-card img.slide-blur{filter:blur(15px) brightness(.72) saturate(.78);opacity:.5}.slide-card:after{height:92px}.package-carousel .package-arrow{width:34px;height:34px;background:rgba(255,255,255,.86);backdrop-filter:blur(8px)}.package-carousel .package-arrow.prev{left:9px}.package-carousel .package-arrow.next{right:9px}.slide-info{left:12px;right:12px;bottom:11px;gap:7px;align-items:center}.slide-open{max-width:49%;min-height:34px;padding:7px 9px;font-size:12px;line-height:1.15}.slide-copy{gap:5px}.slide-info h3{font-size:19px}.slide-pill{font-size:11px;padding:5px 8px}.section-head{display:block}.destination-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid,.services{grid-template-columns:1fr}.btn{width:100%}.nav-actions{min-width:122px}.nav-actions .btn-wa{width:auto}.nav-actions .btn-mail{display:none}h1{font-size:3rem}}
-    @media(min-width:621px){.slider-bar p{color:var(--muted);margin:8px 0 0;line-height:1.45}.travel-slider-section{padding-top:30px;padding-bottom:30px;background:linear-gradient(180deg,#fff 0%,#f8f9f5 100%)}.quick-card{border-radius:16px}.card,.service{border-radius:14px}}
+    @media(max-width:900px){.hero-inner{grid-template-columns:1fr;gap:26px}.hero{padding:44px 18px 38px}.hero-carousel{max-width:640px}.catalog-tools{grid-template-columns:1fr}.destination-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.services{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:620px){.topbar-inner{align-items:flex-start}.nav-actions .btn-soft{display:none}.hero{padding:34px 16px 30px}.hero h1{font-size:2.5rem}.hero-search{flex-direction:column}.hero-search .btn-search{width:100%;justify-content:center}.card-actions{grid-template-columns:1fr;display:grid}.travel-slider-section{padding:22px 0 26px}.travel-slider-section .slider-shell{width:100%;max-width:none}.travel-slider-section .slider-bar{padding:0 16px;align-items:flex-start;margin-bottom:12px}.travel-slider-section .slider-bar p{font-size:13px;line-height:1.4;margin:6px 0 0}.package-carousel{padding:0}.travel-slider-section .travel-slider{grid-auto-columns:100%;padding:2px 0 10px}.slide-card{width:100%;height:auto;aspect-ratio:4/3;max-height:none;border-radius:0;box-shadow:none}.slide-card img.slide-blur{filter:blur(15px) brightness(.72) saturate(.78);opacity:.5}.slide-card:after{height:92px}.package-carousel .package-arrow{width:34px;height:34px;background:rgba(255,255,255,.86);backdrop-filter:blur(8px)}.package-carousel .package-arrow.prev{left:9px}.package-carousel .package-arrow.next{right:9px}.slide-info{left:12px;right:12px;bottom:11px;gap:7px;align-items:center}.slide-open{max-width:49%;min-height:34px;padding:7px 9px;font-size:12px;line-height:1.15}.slide-copy{gap:5px}.slide-info h3{font-size:19px}.slide-pill{font-size:11px;padding:5px 8px}.section-head{display:block}.destination-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid,.services{grid-template-columns:1fr}.btn{width:100%}.nav-actions{min-width:122px}.nav-actions .btn-wa{width:auto}.nav-actions .btn-mail{display:none}h1{font-size:3rem}}
+    @media(min-width:621px){.slider-bar p{color:var(--muted);margin:8px 0 0;line-height:1.45}.travel-slider-section{padding-top:30px;padding-bottom:30px;background:linear-gradient(180deg,#fff 0%,#f8f9f5 100%)}.card,.service{border-radius:14px}}
   </style>
 
 </head>
@@ -153,14 +180,30 @@
   </header>
 
   <main>
-        <section class="section travel-slider-section" aria-label="Paquetes Europa 2027">
-      <div class="wrap slider-shell">
-        <div class="slider-bar">
-          <div>
-            <h2>Europa 2027</h2>
-            <p>Explora los nuevos itinerarios. Selecciona un paquete para abrir su folleto en PDF.</p>
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <span class="eyebrow"><i class="fa-solid fa-plane-departure"></i> Agencia de viajes Jade &middot; Playa del Carmen</span>
+          <h1>Tu pr&oacute;ximo viaje empieza con una buena asesor&iacute;a.</h1>
+          <p class="hero-copy">Explora viajes reales, compara opciones y habla con un asesor antes de reservar. Jade re&uacute;ne circuitos internacionales y experiencias en un solo lugar.</p>
+          <form class="hero-search" id="heroSearchForm" role="search">
+            <label class="searchbox" for="heroSearchInput">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input id="heroSearchInput" type="search" placeholder="Busca Jap&oacute;n, Europa, Tailandia, Per&uacute;..." autocomplete="off" aria-label="Buscar viajes">
+            </label>
+            <button class="btn-search" type="submit"><i class="fa-solid fa-magnifying-glass"></i> Buscar</button>
+          </form>
+          <div class="hero-chips" role="tablist" aria-label="Filtros r&aacute;pidos">
+            <button class="chip active" type="button" data-filter="all">Todos</button>
+            <button class="chip" type="button" data-filter="europa">Europa</button>
+            <button class="chip" type="button" data-filter="asia">Asia</button>
+            <button class="chip" type="button" data-filter="japon">Jap&oacute;n</button>
+            <button class="chip" type="button" data-filter="crucero">Cruceros</button>
           </div>
+          <p class="hero-note">&iquest;Prefieres hablar directo? <a href="https://wa.me/529986180380?text=Hola%20Jade%2C%20quiero%20cotizar%20un%20viaje" target="_blank" rel="noopener">Escr&iacute;benos por WhatsApp</a> &middot; 998 618 0380</p>
         </div>
+        <div class="hero-carousel">
+          <div class="hero-carousel-label"><strong>Salidas especiales</strong><span>Europa 2027</span></div>
         <div class="package-carousel">
           <button class="icon-btn package-arrow prev" type="button" id="sliderPrev" aria-label="Paquete anterior"><i class="fa-solid fa-chevron-left"></i></button>
           <div class="travel-slider" id="travelSlider">
@@ -216,32 +259,11 @@
             <button class="package-dot" type="button" data-package-index="1" aria-label="Ver Gran Tour de Europa con Harry Potter" aria-current="false"></button>
             <button class="package-dot" type="button" data-package-index="2" aria-label="Ver Alemania" aria-current="false"></button>
         </div>
+        </div>
       </div>
     </section>
 
-    <section class="hero">
-      <div class="hero-inner">
-        <div>
-          <div class="eyebrow"><i class="fa-solid fa-plane-departure"></i> Itinerario oficial</div>
-          <h1>Viajes a tu medida con JADE</h1>
-          <p class="hero-copy">Circuitos internacionales, paquetes nacionales, vuelos, graduaciones, luna de miel y experiencias listas para cotizar con atencion directa.</p>
-          <div class="hero-actions">
-            <a class="btn btn-dark" href="#catalogo"><i class="fa-solid fa-compass"></i> Explorar ofertas</a>
-            <a class="btn btn-primary" href="tel:+529986180380"><i class="fa-solid fa-phone"></i> 998 618 0380</a>
-          </div>
-        </div>
-        <aside class="quick-card">
-          <h2>Islas Griegas y Balcanes Al Completo.</h2>
-          <p>Oferta destacada: 15 dias desde $1,599 USD.</p>
-          <div class="metrics">
-            <div class="metric"><strong>21</strong><span>ofertas</span></div>
-            <div class="metric"><strong>$699</strong><span>desde</span></div>
-            <div class="metric"><strong>19</strong><span>dias max.</span></div>
-          </div>
-          <a class="btn btn-wa" href="https://wa.me/529986180380?text=Hola%20Jade%2C%20quiero%20informacion%20de%20Islas%20Griegas%20y%20Balcanes%20Al%20Completo." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Cotizar destacado</a>
-        </aside>
-      </div>
-    </section>
+    <section class="onlyBooker_section onlyBooker_fixed"><div id="ptw-container" class="ptw-horizontal-search bookerContainer"><script type="text/javascript" src="https://widgets.priceres.com.mx/travel-agencyweb/jsonpBooker/startWidget?container=ptw-container&UseConfigs=false&IsHorizontal=true&WhiteLabelId=jade-agencia-de-viajes-"></script></div></section>
 
     <section class="section" id="catalogos">
       <div class="wrap">
@@ -977,6 +999,30 @@
       clearTimeout(searchTimer);
       const query = removeMegaTravel(searchInput.value);
       searchTimer = setTimeout(() => runApiSearch(query), 420);
+    });
+
+    /* Héroe nuevo (dic 2026, a pedido de Elia): el buscador y los chips del
+       héroe usan el mismo filtro del catálogo (#catalogSearch + chips) y
+       bajan a la sección de ofertas al buscar o filtrar. */
+    const heroSearchForm = document.getElementById('heroSearchForm');
+    const heroSearchInput = document.getElementById('heroSearchInput');
+    const catalogSection = document.getElementById('catalogo');
+    function goToCatalog() {
+      catalogSection?.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
+    }
+    heroSearchForm?.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const query = (heroSearchInput?.value || '').trim();
+      if (searchInput) searchInput.value = query;
+      applyCatalogFilters();
+      runApiSearch(query);
+      goToCatalog();
+    });
+    document.querySelectorAll('.hero-chips .chip[data-filter]').forEach((heroChip) => {
+      heroChip.addEventListener('click', () => {
+        document.querySelectorAll('.chip[data-filter]').forEach((item) => item.classList.toggle('active', item.dataset.filter === heroChip.dataset.filter));
+        goToCatalog();
+      });
     });
 
     const travelSlider = document.getElementById('travelSlider');
